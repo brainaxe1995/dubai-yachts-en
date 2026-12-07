@@ -6,6 +6,7 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 import { writeReport } from "./scripts/seo-audit.mjs";
+import { blogCardsPlugin } from "./scripts/blog-cards-plugin.mjs";
 
 /**
  * Runs the SEO validation on every build (and once on dev server start),
@@ -68,7 +69,7 @@ export default defineConfig({
     compressPublicAssets: { brotli: true, gzip: true },
   } as never,
   vite: {
-    plugins: [seoValidationPlugin()],
+    plugins: [seoValidationPlugin(), blogCardsPlugin()],
     build: {
       rollupOptions: {
         output: {

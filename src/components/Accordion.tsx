@@ -8,10 +8,13 @@ export function Accordion({
   items,
   defaultOpen = 0,
   titleAs: TitleTag = "h3",
+  plain = false,
 }: {
   items: readonly FaqItem[];
   defaultOpen?: number;
   titleAs?: "h3" | "h4" | "h5" | "h6" | "div";
+  /** Show answers as plain text, without the keyword highlighting (used for blog agent posts). */
+  plain?: boolean;
 }) {
   const [open, setOpen] = useState<number>(defaultOpen);
 
@@ -46,7 +49,7 @@ export function Accordion({
               }`}
             >
               <div className="overflow-hidden">
-                <p className="px-5 pb-5 text-sm leading-loose text-muted-foreground md:text-[15px]">{renderInline(it.a)}</p>
+                <p className="px-5 pb-5 text-sm leading-loose text-muted-foreground md:text-[15px]">{plain ? it.a : renderInline(it.a)}</p>
               </div>
             </div>
           </div>

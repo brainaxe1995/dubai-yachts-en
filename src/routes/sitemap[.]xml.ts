@@ -23,6 +23,7 @@ interface SitemapEntry {
   path: string;
   changefreq?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
   priority?: string;
+  lastmod?: string;
 }
 
 const staticEntries: SitemapEntry[] = [
@@ -55,9 +56,17 @@ function withSlash(path: string): string {
 }
 
 // Blog entries appended lazily inside the handler to avoid module-init circular imports.
-function getEntries(): SitemapEntry[] {
+async function getEntries(): Promise<SitemapEntry[]> {
+  // Blog v2: posts the blog agent writes to src/content/blog/*.json, lastmod = updated_at.
+  const { sitemapEntriesV2 } = await import("@/data/blog-v2");
   return [
     ...staticEntries,
+    ...sitemapEntriesV2(posts).map((e) => ({
+      path: `/blog/${e.slug}`,
+      changefreq: "monthly" as const,
+      priority: "0.5",
+      lastmod: e.lastmod,
+    })),
     ...posts.map((p) => ({
       path: `/blog/${p.slug}`,
       changefreq: "monthly" as const,
@@ -71,10 +80,11 @@ export const Route = createFileRoute("/sitemap.xml")({
     handlers: {
       GET: async ({ request }) => {
         const baseUrl = resolveBaseUrl(request);
-        const urls = getEntries().map((e) =>
+        const urls = (await getEntries()).map((e) =>
           [
             `  <url>`,
             `    <loc>${baseUrl}${encodeURI(withSlash(e.path))}</loc>`,
+            e.lastmod ? `    <lastmod>${e.lastmod}</lastmod>` : null,
             e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
             e.priority ? `    <priority>${e.priority}</priority>` : null,
             `  </url>`,
