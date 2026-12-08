@@ -15,7 +15,15 @@ export type PostV2Extra =
   | { type: "tip"; title: string; text: string }
   | { type: "checklist"; title: string; items: string[] }
   | { type: "table"; title: string; columns: string[]; rows: string[][] };
-export type PostV2Section = { h2: string; intro: string; points: PostV2Point[]; extra: PostV2Extra | null };
+/** The block a section's points are shown in (the agent picks it per section). Missing: "points". */
+export type PostV2Format = "points" | "steps" | "qa" | "cards" | "timeline" | "mistakes";
+export type PostV2Section = {
+  h2: string;
+  intro: string;
+  points: PostV2Point[];
+  extra: PostV2Extra | null;
+  format?: PostV2Format;
+};
 export type PostV2ImageRef = { src: string; alt: string; width: number; height: number };
 
 /** The JSON file the agent writes (docs/specs/2026-12-07-blog-round2-design.md, section 2). */

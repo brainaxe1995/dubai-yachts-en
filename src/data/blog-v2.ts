@@ -25,11 +25,18 @@ import {
   type BlogCardView,
   type PostV2Body,
   type PostV2Extra,
+  type PostV2Format,
   type PostV2View,
   type ResolvedImage,
 } from "@/lib/blog-v2-shared";
 
 const BLOG_PATH = "/blog/";
+
+const FORMATS: readonly PostV2Format[] = ["points", "steps", "qa", "cards", "timeline", "mistakes"];
+/** The section's block; anything unknown shows as numbered points. */
+function normalizeFormat(raw: unknown): PostV2Format {
+  return FORMATS.includes(raw as PostV2Format) ? (raw as PostV2Format) : "points";
+}
 
 /** The fields read from an old post (src/data/blog.ts). */
 export type LegacyPostLike = {
@@ -268,6 +275,7 @@ function normalizePost(raw: Record<string, unknown>, card: Card): PostV2Body {
           .map((p) => ({ h3: str(p["h3"]), text: str(p["text"]) }))
           .filter((p) => p.h3 || p.text),
         extra: normalizeExtra(s["extra"]),
+        format: normalizeFormat(s["format"]),
       }))
       .filter((s) => s.h2),
     faq_heading: str(raw["faq_heading"]),
