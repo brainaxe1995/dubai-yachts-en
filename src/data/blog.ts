@@ -11,6 +11,7 @@ import breakfastImg from "@/assets/packages/yacht-breakfast-package-dubai.webp";
 import romanticImg from "@/assets/packages/romantic-yacht-dinner-package-dubai.webp";
 import cakeImg from "@/assets/extras/cake.webp";
 import refitImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-6.webp";
+import newYearImg from "@/assets/yachts/majesty-70-ft-yacht-rental-dubai/majesty-70-ft-yacht-rental-dubai-13.webp";
 
 export type BlogPost = {
   slug: string;
@@ -26,6 +27,67 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "new-years-eve-yacht-dubai-fireworks",
+    title: "Dubai New Year Yacht Charter: Pick Your View",
+    description:
+      "Plan your Dubai New Year yacht charter around JBR, Palm Jumeirah or Burj Al Arab. Pick your view, check deck space and settle boarding details with us.",
+    tag: "Guide",
+    date: "10 December 2026",
+    image: newYearImg,
+    keywords: "Dubai New Year yacht charter, yacht charter Dubai, Dubai yacht fireworks, Palm Jumeirah fireworks",
+    intro:
+      "Your Dubai New Year yacht charter starts with one favourite waterfront view. Choose JBR, Palm Jumeirah or Burj Al Arab before picking your yacht. Thursday 31 December 2026 brings the countdown into 2027. we can plan around your first choice, with other distant displays as extras.",
+    sections: [
+      {
+        h: "Which Dubai New Year Yacht Charter View Suits You?",
+        p: [
+          "Choose your main display, then talk through the deck and boarding details with us.",
+        ],
+      },
+      {
+        h: "Choose Your Waterfront",
+        p: [
+          "The National's list, updated on 9 December, names The Beach at JBR. Dubai Marina helps place it on the map, but promises no viewing berth.",
+          "Atlantis The Palm and Atlantis The Royal are listed for midnight fireworks. Seeing both equally well depends on your position at sea",
+          "Burj Al Arab, Jumeirah Beach Hotel and Jumeirah Marsa Al Arab appear too. Pick one main direction before choosing your yacht. For private evening, a clear first choice helps us plan.",
+        ],
+      },
+      {
+        h: "Keep Distant Shows In Their Place",
+        p: [
+          "Burj Khalifa and Burj Park have listed midnight fireworks, drones and lights. The tower stands inland, away from your coastal yacht view. The J1 Beach listing describes its show as distant.",
+          "Detailed lights and drone shapes may be hard to see from sea. Al Seef on Dubai Creek and Dubai Creek Harbour are separate choices. they are not extra stops on a Marina route.",
+        ],
+      },
+      {
+        h: "Let The Captain Pick The Position",
+        p: [
+          "The deck is yours, the sea is shared.",
+          "RTA ferry, abra and water taxi cruises share the waterways. We cannot promise an exact spot at sea. Our captain follows official rules and conditions when choosing where to wait.",
+          "As of 10 December, the 31 December 2026 marine plan is not out yet. Dubai Media Office reported last year's plan in mid December. last year's times cannot set this year's sailing plan",
+        ],
+      },
+      {
+        h: "Check Where Everyone Will Sit",
+        p: [
+          "For yacht charter Dubai plans, check usable outdoor space before cabin style. Rails, roof supports and other guests can block seated views.",
+          "Tell us children's ages so we can discuss what suits them and boarding needs. For family evening, seats and the late finish matter too.",
+          "Wear clothes you can move in and footwear suited to boarding rules. Bring a light layer and a small bag also",
+        ],
+      },
+      {
+        h: "Settle Boarding And Your Booking",
+        p: [
+          "Keep your meeting pin, crew number, arrival time and boarding deadline together. Arrive with everyone ready, and agree your return details.",
+          "Follow crew guidance, keep access clear and ready your phone before midnight. your return follows agreed plans and official movement controls.",
+          "Send group size and preferred view through WhatsApp on +971544420441. We'll discuss the yacht, free dates, price, boarding and intended viewing area.",
+          "Normal cruising prices do not settle a New Year's Eve quote. Ask about a private chef if wanted; do not assume one is included.",
+        ],
+      },
+    ],
+    cta: "Plan Your Midnight View",
+  },
   {
     slug: "luxury-yacht-refits-dubai",
     title: "Luxury Yacht Refits in Dubai: What to Check Before You Book",
