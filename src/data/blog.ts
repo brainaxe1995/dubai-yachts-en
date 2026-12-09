@@ -10,6 +10,7 @@ import fishingPrivate from "@/assets/fishing/private-yacht-fishing-trip-dubai.we
 import breakfastImg from "@/assets/packages/yacht-breakfast-package-dubai.webp";
 import romanticImg from "@/assets/packages/romantic-yacht-dinner-package-dubai.webp";
 import cakeImg from "@/assets/extras/cake.webp";
+import refitImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-6.webp";
 
 export type BlogPost = {
   slug: string;
@@ -25,6 +26,70 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "luxury-yacht-refits-dubai",
+    title: "Luxury Yacht Refits in Dubai: What to Check Before You Book",
+    description:
+      "Luxury yacht refits in Dubai are not all the same. Learn how to read the refit dates, work list and recent photos before you book your yacht.",
+    tag: "Guide",
+    date: "9 December 2026",
+    image: refitImg,
+    keywords: "luxury yacht refits in Dubai, yacht refit, refitted yacht, luxury yacht rental Dubai Marina, yacht interior",
+    intro:
+      "Luxury yacht refits in Dubai can mean new cushions or a full rebuild. The word refit does not tell you which one. Many people search luxury yacht rental Dubai Marina and see this word in the listing. Here we show you what to ask before you book.",
+    sections: [
+      {
+        h: "What Do Luxury Yacht Refits in Dubai Really Change?",
+        p: [
+          "A refit can change seats, rooms or systems. Check these points first.",
+        ],
+      },
+      {
+        h: "Ask Which Kind of Work Was Done",
+        p: [
+          "A light refresh means new seat covers, paint or lights. the sofa under the cover may still be the old one.",
+          "An interior rework means new furniture or a changed room layout. The work list should say it clearly.",
+          "Technical work means cooling, equipment and hidden systems. Ask if each part was serviced, repaired or replaced. A new saloon does not mean new engines",
+        ],
+      },
+      {
+        h: "Know the Build Year and the Refit Dates",
+        p: [
+          "The build year is the year the yacht was made. A refit does not change it.",
+          "Ask for the date when the refit was finished. Planned work and work in progress are not ready yet.",
+          "If the work was done in stages, ask for a date for each stage. Seats, bathrooms and equipment can have different dates",
+        ],
+      },
+      {
+        h: "Check the Rooms You Will Use Most",
+        p: [
+          "You will sit on the sofa all evening.",
+          "Look at how the saloon seats are placed and where table is. Check how much space you have to walk.",
+          "The dining area needs the same check. ask if the table and chairs are new, or only the surface was changed.",
+          "Imagine you pull out a chair while someone is sitting next to you. Then look at the photo again",
+        ],
+      },
+      {
+        h: "Find Out What Stayed the Same",
+        p: [
+          "If the listing says new saloon seats, ask about the deck furniture also. a part with no description is just unknown.",
+          "Steps, doorways, fixed seats and room walls may stay as they were. Check them if someone in your group needs easy movement.",
+          "When you arrive, walk through the spaces you chose. if something looks different from the description we agreed, tell our crew.",
+        ],
+      },
+      {
+        h: "Look at Recent Photos Before You Book",
+        p: [
+          "Photos should show the yacht after the work. Ask the date each photo was taken, not the date it was uploaded.",
+          "Ask for one photo of the whole room, taken from the door. a wide lens can make a small room look big.",
+          "Many guest forget the parts that were not refitted. Ask for recent photos of them too.",
+          "A newer refit does not always mean a better trip. For luxury yacht rental Dubai Marina, the right spaces matter more than the refit year.",
+          "Found a refit description you like? Send it to us on WhatsApp, +971 54 442 0441. Tell us the evening you want and the spaces that matter most. For the date you want, we confirm the yacht details and the recent photos we have.",
+        ],
+      },
+    ],
+    cta: "Ask us about a refitted yacht",
+  },
   {
     slug: "complete-guide-choosing-right-yacht-dubai",
     title: "Complete Guide Choosing Right Yacht Dubai",
