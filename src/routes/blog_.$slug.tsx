@@ -10,8 +10,6 @@ import { CONTACT } from "@/data/site";
 import { waAbout } from "@/lib/whatsapp";
 import { redirect } from "@tanstack/react-router";
 import { imgSrcSet, SIZES } from "@/lib/img";
-import { PostV2Article } from "@/components/blog/PostV2Article";
-import { isPostV2View, postV2Head } from "@/lib/blog-v2-shared";
 
 // 301 map — old slug -> new slug for blog posts renamed per client doc.
 const SLUG_REDIRECTS: Record<string, string> = {
@@ -20,22 +18,16 @@ const SLUG_REDIRECTS: Record<string, string> = {
 };
 
 export const Route = createFileRoute("/blog_/$slug")({
-  loader: async ({ params }) => {
+  loader: ({ params }) => {
     const target = SLUG_REDIRECTS[params.slug];
     if (target) {
       throw redirect({ to: "/blog/$slug", params: { slug: target }, statusCode: 301 });
     }
     const post = findPost(params.slug);
-    if (post) return post;
-    // Blog v2: posts the blog agent writes to src/content/blog/*.json.
-    // Imported on demand so they stay out of the main bundle.
-    const { loadPostV2 } = await import("@/data/blog-v2");
-    const view = await loadPostV2(params.slug, posts);
-    if (!view) throw notFound();
-    return view;
+    if (!post) throw notFound();
+    return post;
   },
   head: ({ loaderData }) => {
-    if (isPostV2View(loaderData)) return postV2Head(loaderData);
     const p = loaderData;
     if (!p) return {};
     const url = `https://dubai-yachts.ae/blog/${p.slug}`;
@@ -84,15 +76,8 @@ export const Route = createFileRoute("/blog_/$slug")({
       ],
     };
   },
-  component: BlogPostPage,
+  component: BlogPost,
 });
-
-type LegacyPost = NonNullable<ReturnType<typeof findPost>>;
-
-function BlogPostPage() {
-  const data = Route.useLoaderData();
-  return isPostV2View(data) ? <PostV2Article view={data} /> : <BlogPost p={data} />;
-}
 
 function useReadingProgress() {
   const [pct, setPct] = useState(0);
@@ -118,7 +103,8 @@ function estimateReadMinutes(post: ReturnType<typeof findPost>): number {
   return Math.max(2, Math.round(words / 200));
 }
 
-function BlogPost({ p }: { p: LegacyPost }) {
+function BlogPost() {
+  const p = Route.useLoaderData();
   const related = posts.filter((x) => x.slug !== p.slug).slice(0, 3);
   const readMin = estimateReadMinutes(p);
   const progress = useReadingProgress();

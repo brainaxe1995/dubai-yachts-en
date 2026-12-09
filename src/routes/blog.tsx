@@ -4,7 +4,6 @@ import { Calendar, Tag } from "lucide-react";
 import { PageHero, SectionHeading } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
 import { posts } from "@/data/blog";
-import { blogIndexCards } from "@/data/blog-v2";
 import pageHero from "@/assets/heroes/blog.webp";
 
 export const Route = createFileRoute("/blog")({
@@ -30,12 +29,8 @@ export const Route = createFileRoute("/blog")({
 
 function Blog() {
   const [activeTag, setActiveTag] = useState<string>("All");
-  // Old posts and blog agent posts (src/content/blog/*.json), newest first.
-  const cards = blogIndexCards(posts);
-  // Tag buttons keep the order of the old posts; a new tag is added at the end.
-  const tagOrder = [...cards.filter((c) => !c.isV2), ...cards.filter((c) => c.isV2)];
-  const tags = ["All", ...Array.from(new Set(tagOrder.map((p) => p.tag)))];
-  const filtered = activeTag === "All" ? cards : cards.filter((p) => p.tag === activeTag);
+  const tags = ["All", ...Array.from(new Set(posts.map((p) => p.tag)))];
+  const filtered = activeTag === "All" ? posts : posts.filter((p) => p.tag === activeTag);
 
   return (
     <>
@@ -79,17 +74,15 @@ function Blog() {
                 params={{ slug: p.slug }}
                 className="group block h-full overflow-hidden rounded-2xl border border-border bg-card shadow-luxe transition-transform hover:-translate-y-1"
               >
-                <div className={`relative aspect-[3/2] overflow-hidden${p.image ? "" : " bg-primary-deep"}`}>
-                  {p.image ? (
-                    <img
-                      src={p.image.url}
-                      alt={p.image.alt}
-                      loading="lazy"
-                      width={p.image.width ?? 1200}
-                      height={p.image.height ?? 800}
-                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                  ) : null}
+                <div className="relative aspect-[3/2] overflow-hidden">
+                  <img
+                    src={p.image}
+                    alt={p.title}
+                    loading="lazy"
+                    width={1200}
+                    height={800}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
                   <span className="absolute end-3 top-3 rounded-full bg-gold px-3 py-1 text-xs font-bold text-primary-deep">
                     {p.tag}
                   </span>
@@ -97,7 +90,7 @@ function Blog() {
                 <div className="p-5">
                   <div className="flex items-center gap-3 text-xs text-muted-foreground">
                     <span className="inline-flex items-center gap-1">
-                      <Calendar className="h-3 w-3" /> {p.dateLabel}
+                      <Calendar className="h-3 w-3" /> {p.date}
                     </span>
                     <span className="inline-flex items-center gap-1">
                       <Tag className="h-3 w-3" /> {p.tag}
@@ -106,7 +99,7 @@ function Blog() {
                   <h3 className="mt-3 line-clamp-2 text-lg font-bold text-foreground group-hover:text-gold-deep">
                     {p.title}
                   </h3>
-                  <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted-foreground">{p.text}</p>
+                  <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted-foreground">{p.description}</p>
                   <span className="mt-4 inline-block text-sm font-bold text-gold-deep">Read article →</span>
                 </div>
               </Link>
