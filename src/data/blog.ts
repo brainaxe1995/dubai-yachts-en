@@ -12,6 +12,7 @@ import romanticImg from "@/assets/packages/romantic-yacht-dinner-package-dubai.w
 import cakeImg from "@/assets/extras/cake.webp";
 import refitImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-6.webp";
 import newYearImg from "@/assets/yachts/majesty-70-ft-yacht-rental-dubai/majesty-70-ft-yacht-rental-dubai-13.webp";
+import corporatePartyImg from "@/assets/parties/engagement-yacht-party-dubai/engagement-yacht-party-dubai-1.webp";
 
 export type BlogPost = {
   slug: string;
@@ -27,6 +28,67 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "corporate-yacht-party-dubai-year-end",
+    title: "Corporate Yacht Party Dubai For Your Year End",
+    description:
+      "Plan your corporate yacht party Dubai with space for dinner, sunset boarding and clear food plans. Give your team an easy December evening on the water.",
+    tag: "Guide",
+    date: "11 December 2026",
+    image: corporatePartyImg,
+    keywords: "Corporate yacht party Dubai, yacht charter Dubai, December team party, Company yacht dinner",
+    intro:
+      "Your corporate yacht party Dubai plan starts with who can join. Choose a December date, a guest count and your party mood. We can discuss yacht charter Dubai options from there. The office spreadsheet can take the evening off.",
+    sections: [
+      {
+        h: "How To Plan Your Corporate Yacht Party Dubai",
+        p: [
+          "Give your team time for dinner, a few thanks and easy chats.",
+        ],
+      },
+      {
+        h: "Choose Space Your Team Can Use",
+        p: [
+          "Pick your yacht around how the team will spend the evening. For dinner, check everyone can sit together with room for service.",
+          "For a lively gathering, allow clear paths and space for the welcome. Food setups and screens take room also",
+          "Check indoor seats for guests who want shelter. yacht length alone cannot tell you the agreed guest capacity. Share screen, sound and power needs early, and agree equipment separately.",
+        ],
+      },
+      {
+        h: "Put One Person In Charge",
+        p: [
+          "Check leave plans and shifts before asking colleagues to choose dates. Give replies a deadline, then name one organiser and a booking approver.",
+          "Send us your first date, backup date, guest range, timing and budget. Say if you want a quiet dinner or a livelier party.",
+          "Before paying, get the yacht, capacity, duration, plans and terms in writing. Share finance needs, correct billing details and your office deadline early. Allow time for arrival, welcome, dinner and chats",
+        ],
+      },
+      {
+        h: "Give Dinner Its Own Plan",
+        p: [
+          "Good food needs a little homework.",
+          "Ask one colleague to gather food needs in private. Agree the menu, serving style and meal time to fit your space. Ask if a private chef is available.",
+          "Give guests with different drink tastes a fair choice. check what is offered, what is included and rules for bringing drinks. Get the drinks plan in writing before guests arrive.",
+        ],
+      },
+      {
+        h: "Leave Room For December Light",
+        p: [
+          "Early December sunset in Dubai is around 5:30 pm. Plan afternoon boarding, with enough time for everyone to arrive.",
+          "Send the boarding spot and arrival time ahead. Keep a named guest list and remind everyone to bring ID. One organiser should stay reachable when guests arrive to the marina.",
+          "Keep sunset free for chats, then give a short thank-you. Lower music for speeches and keep dinner chat easy. Ask guests to bring light layer, and share onward travel plans before returning",
+        ],
+      },
+      {
+        h: "Settle The Last Details",
+        p: [
+          "Share branding artwork, sizes and placement before making anything. Keep slides short and let one person handle music requests. Agree later volume changes with our crew.",
+          "Settle weather terms and who calls whom before booking. Indoor seats cannot replace safe sailing conditions. Our captain's safety calls come before the party plan.",
+          "Send Toot Fun Yachts your guest count, date and party idea. Reach us on WhatsApp at +971544420441 before sending the invites.",
+        ],
+      },
+    ],
+    cta: "Plan Your Team Night",
+  },
   {
     slug: "new-years-eve-yacht-dubai-fireworks",
     title: "Dubai New Year Yacht Charter: Pick Your View",
