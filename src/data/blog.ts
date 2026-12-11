@@ -13,6 +13,7 @@ import cakeImg from "@/assets/extras/cake.webp";
 import refitImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-6.webp";
 import newYearImg from "@/assets/yachts/majesty-70-ft-yacht-rental-dubai/majesty-70-ft-yacht-rental-dubai-13.webp";
 import corporatePartyImg from "@/assets/parties/engagement-yacht-party-dubai/engagement-yacht-party-dubai-1.webp";
+import familyHolidayImg from "@/assets/yachts/gulf-craft-90-ft-yacht-rental-dubai/gulf-craft-90-ft-yacht-rental-dubai-4.webp";
 
 export type BlogPost = {
   slug: string;
@@ -28,6 +29,67 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "family-yacht-charter-dubai-holiday-visitors",
+    title: "Family Yacht Charter Dubai With Visiting Relatives",
+    description:
+      "Plan a family yacht charter Dubai trip with visiting relatives. Get simple tips on seats, children, food and boarding, with time for the host to relax.",
+    tag: "Guide",
+    date: "12 December 2026",
+    image: familyHolidayImg,
+    keywords: "Family yacht charter Dubai, Dubai yacht hire, Visiting relatives, Family yacht trip",
+    intro:
+      "Your family yacht charter Dubai plan starts with the people coming aboard. Parents may want a quiet chat while cousins want everyone together. We can discuss Dubai yacht hire around their pace and needs. You deserve a seat beside them, with no more airport runs for now.",
+    sections: [
+      {
+        h: "Family Yacht Charter Dubai For All Ages",
+        p: [
+          "Start with your family's needs, then choose the boat and time.",
+        ],
+      },
+      {
+        h: "Pick A Time After Everyone Has Rested",
+        p: [
+          "Leave recovery time after flights, especially for guests travelling far. Morning suits early risers who feel tired after lunch. Keep breakfast slow and leave enough time for boarding.",
+          "Early sunset suits relatives who need a slow start. December sunset falls around 5:30pm, so plan your sailing time around it. pack warm layers for older guests",
+          "Choose a trip length your least energetic relative can enjoy. Allow time to board and chat, then leave a gap before dinner.",
+        ],
+      },
+      {
+        h: "Choose Seats Before Choosing The Boat",
+        p: [
+          "Send separate counts for adults and children, including anyone still deciding. We can discuss fleet options using that full guest list.",
+          "Look for shaded, supportive seats where older guests can join the chat. Mention mobility needs and check paths between shared spaces. A lovely deck needs good seats also.",
+          "For a baby, share your needs and the pushchair's folded size. Check boarding space, storage and room to move before choosing.",
+        ],
+      },
+      {
+        h: "Give Each Child A Clear Plan",
+        p: [
+          "Small guests need clear plans too.",
+          "Share children's ages and sizes to discuss suitable life jackets before booking. Assign an adult to watch each younger child. Follow our crew's safety advice",
+          "Discuss swimming first, including each child's age and ability. our captain decides what suits the conditions. Keep swimming off the promise list until then.",
+        ],
+      },
+      {
+        h: "Settle Food Before Shopping",
+        p: [
+          "Our yacht packages can help you think through meal plans. Keep food simple if your family mainly wants to chat.",
+          "Ask on WhatsApp about drinks, cake, life jackets and diet needs. For lunch on board, ask us what food options suit your group before you plan. Extras you ask for are not included unless we confirm them.",
+          "Ask before bringing your own food or drinks, including storage and prep needs. agree on those details before shopping",
+        ],
+      },
+      {
+        h: "Share One Plan Before Boarding",
+        p: [
+          "Every guest needs ID; check our boarding documents guide beforehand. Share boarding details with each household, then listen to the crew's briefing. Let older guests settle into their seats.",
+          "Plan early for busy Christmas Day, Friday 25 December, and New Year's Eve, Thursday 31 December. School winter break runs from 14 December to 3 January.",
+          "Choose one family contact to gather names, times and comfort needs. Send these with your dates to Toot Fun Yachts on WhatsApp at +971544420441.",
+        ],
+      },
+    ],
+    cta: "Plan Your Family Outing",
+  },
   {
     slug: "corporate-yacht-party-dubai-year-end",
     title: "Corporate Yacht Party Dubai For Your Year End",
