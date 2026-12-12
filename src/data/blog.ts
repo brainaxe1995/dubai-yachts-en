@@ -14,6 +14,7 @@ import refitImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floatin
 import newYearImg from "@/assets/yachts/majesty-70-ft-yacht-rental-dubai/majesty-70-ft-yacht-rental-dubai-13.webp";
 import corporatePartyImg from "@/assets/parties/engagement-yacht-party-dubai/engagement-yacht-party-dubai-1.webp";
 import familyHolidayImg from "@/assets/yachts/gulf-craft-90-ft-yacht-rental-dubai/gulf-craft-90-ft-yacht-rental-dubai-4.webp";
+import anniversaryDinnerImg from "@/assets/packages/romantic-yacht-dinner-package-dubai/romantic-yacht-dinner-package-dubai-4.webp";
 
 export type BlogPost = {
   slug: string;
@@ -29,6 +30,68 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "anniversary-yacht-dinner-dubai-december",
+    title: "Anniversary Yacht Dinner Dubai In December",
+    description:
+      "Plan your anniversary yacht dinner Dubai evening with December lights or quieter waters. Talk to us about sunset, dinner seats and your personal requests.",
+    tag: "Guide",
+    date: "13 December 2026",
+    image: anniversaryDinnerImg,
+    keywords: "Anniversary yacht dinner Dubai, romantic yacht dinner Dubai, December yacht dinner, anniversary dinner on a yacht",
+    intro:
+      "Your anniversary yacht dinner Dubai plan starts with how you want to feel. Would you like festival lights, or more quiet time together? Tell us before we talk about flowers and dinner. we can start with just you two and discuss a suitable boat.",
+    sections: [
+      {
+        h: "Plan Your Anniversary Yacht Dinner Dubai Evening",
+        p: [
+          "Choose your mood, dinner time and seats before adding the little extras.",
+        ],
+      },
+      {
+        h: "Choose Lights Or A Quiet Spot",
+        p: [
+          "Dubai Shopping Festival runs from 4 December 2026 to 17 January 2027. Nightly drones and building projections feature between The Beach JBR and Bluewaters.",
+          "Sunset is around 5:30pm, while the festival window runs from 7:30pm to 10:30pm. There are two shows, so discuss the gap and your dinner hour.",
+          "Both may fit if your agreed trip times allow. Our captain decides where we can wait, with no promised spot or clear view. A quieter spot is a preference too",
+        ],
+      },
+      {
+        h: "Find Seats For A Proper Chat",
+        p: [
+          "For your romantic yacht dinner Dubai evening, choose seats facing each other. A wide table gap feels wider in the wind.",
+          "Ask our crew for a quiet corner away from the speaker. The boat layout matters, so discuss this before choosing.",
+          "December air gets cooler after dark, especially when you sit still. Ask about indoor dining if either of you feels cold easily. warm shoulders make better dinner company.",
+        ],
+      },
+      {
+        h: "Keep The Evening Easy",
+        p: [
+          "Leave room for a slow dinner.",
+          "Dessert outside may work if the boat and dinner plans allow. Bring a warm layer each, and keep yours close also.",
+          "Wear clothes you can move in and shoes with steady grip. Ask us about onboard footwear rules before you arrive",
+          "Board early enough to settle before sunset around 5:30pm. Put bags away, then choose lights, a card or more talk after dinner.",
+        ],
+      },
+      {
+        h: "Ask About Your Personal Extras",
+        p: [
+          "Cake, flowers, decorations and table styling are things to ask about, not things to assume. Music needs a chat too.",
+          "Share your menu wishes, dietary needs and song title before booking. for private dinner, tell us which small detail matters most.",
+          "Ask before buying an outside cake, including its size and storage needs. For a surprise, name your contact and what stays secret. Still share clothing advice with your partner.",
+        ],
+      },
+      {
+        h: "Save Your Date And Share The Plan",
+        p: [
+          "Christmas Day is Friday 25 December, and New Year's Eve is Thursday 31 December. Book early for these holiday weeks.",
+          "Share nearby dates if those work for you too. One small gift fits beside you more easily than a large bag",
+          "Send your date, preferred hours and mood through WhatsApp at +971544420441. Add your dinner hour and indoor seating wishes also.",
+        ],
+      },
+    ],
+    cta: "Plan Your Anniversary",
+  },
   {
     slug: "family-yacht-charter-dubai-holiday-visitors",
     title: "Family Yacht Charter Dubai With Visiting Relatives",
