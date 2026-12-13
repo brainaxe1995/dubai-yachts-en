@@ -15,6 +15,7 @@ import newYearImg from "@/assets/yachts/majesty-70-ft-yacht-rental-dubai/majesty
 import corporatePartyImg from "@/assets/parties/engagement-yacht-party-dubai/engagement-yacht-party-dubai-1.webp";
 import familyHolidayImg from "@/assets/yachts/gulf-craft-90-ft-yacht-rental-dubai/gulf-craft-90-ft-yacht-rental-dubai-4.webp";
 import anniversaryDinnerImg from "@/assets/packages/romantic-yacht-dinner-package-dubai/romantic-yacht-dinner-package-dubai-4.webp";
+import photoshootDecemberImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-5.webp";
 
 export type BlogPost = {
   slug: string;
@@ -30,6 +31,69 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "yacht-photoshoot-dubai-december",
+    title: "Yacht Photoshoot Dubai For December",
+    description:
+      "Plan your yacht photoshoot Dubai outing with December sunset times, simple outfit ideas and family poses. Talk to us about your preferred day and group.",
+    tag: "Guide",
+    date: "14 December 2026",
+    image: photoshootDecemberImg,
+    keywords: "yacht photoshoot Dubai, rent a yacht Dubai, December family portraits, couple yacht portraits",
+    intro:
+      "Your yacht photoshoot Dubai plan starts with soft light and happy faces. December gives you warm light before sunset, around 5:30pm. A private yacht gives families and couples their own space. we can discuss your rent a yacht Dubai plans around that light",
+    sections: [
+      {
+        h: "Plan Your Yacht Photoshoot Dubai Evening",
+        p: [
+          "Give everyone time to settle before the best light arrives.",
+        ],
+      },
+      {
+        h: "Pick A Background With Room For Faces",
+        p: [
+          "Choose the skyline for a clear Dubai feel. Keep faces large, especially for small holiday cards.",
+          "The open sea suits quiet couple portraits with soft colours. Turn towards each other and keep the horizon away from faces.",
+          "Seated portraits help mixed ages stay at similar heights. Small children can sit on a parent's lap. Leave space beside everyone for your card greeting.",
+        ],
+      },
+      {
+        h: "Keep Clothes And Hair Simple",
+        p: [
+          "Pick two colours, perhaps dusty blue and sand, or green and navy. White decks suit some contrast, without big logos or busy prints.",
+          "Bring a light jacket for cooler air after dark. Flat shoes help with footing; ask our crew before going barefoot. Loose scarves need watching also",
+          "A braid, low ponytail or clip keeps hair easier to manage. keep a spare tie close and wear your usual makeup. Try one test portrait before the group gathers.",
+        ],
+      },
+      {
+        h: "Let Everyone Join The Frame",
+        p: [
+          "Nobody needs to miss this one.",
+          "Phones suit relaxed portraits, but clean the lens first. Use normal view and step back safely for groups. Take several frames in both directions.",
+          "A photographer can help with full groups and larger prints. Ask us on WhatsApp before booking someone or bringing your own. Their place needs confirming; packages do not imply photography is included.",
+        ],
+      },
+      {
+        h: "Save The Soft Light For People",
+        p: [
+          "Aim for portraits around 4:30pm to 5:30pm in December. This is your portrait window, not your departure time. Confirm boarding, route and picture plans with us first.",
+          "Arrive to the marina dressed, with your camera ready. Let children settle, then start with everyone together.",
+          "Follow with couples, parent cuddles and close portraits, then natural moments. give children short breaks with their supervising adult and a familiar toy. Our captain decides safe positions",
+          "The optional DSF drone and light show runs at 8pm and 10pm. Dates are 4 December 2026 to 17 January 2027, at The Beach JBR and Bluewaters. Our captain chooses where to wait, with no promised view.",
+        ],
+      },
+      {
+        h: "Sort The Last Details Before Boarding",
+        p: [
+          "Book early, especially Friday 25 December and Thursday 31 December. Tell us portraits come first when choosing your slot.",
+          "Ask about changing space before bringing another outfit. a jacket swap saves time also.",
+          "Drone shots need our team's agreement and the required permissions. Team approval alone does not replace permission to fly.",
+          "Tell us when you want to sail and how many will join. Share your portrait idea on WhatsApp: +971544420441.",
+        ],
+      },
+    ],
+    cta: "Plan Your Portrait Evening",
+  },
   {
     slug: "anniversary-yacht-dinner-dubai-december",
     title: "Anniversary Yacht Dinner Dubai In December",
