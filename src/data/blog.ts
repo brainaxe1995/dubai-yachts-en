@@ -16,6 +16,7 @@ import corporatePartyImg from "@/assets/parties/engagement-yacht-party-dubai/eng
 import familyHolidayImg from "@/assets/yachts/gulf-craft-90-ft-yacht-rental-dubai/gulf-craft-90-ft-yacht-rental-dubai-4.webp";
 import anniversaryDinnerImg from "@/assets/packages/romantic-yacht-dinner-package-dubai/romantic-yacht-dinner-package-dubai-4.webp";
 import photoshootDecemberImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-5.webp";
+import newYear2Img from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-14.webp";
 
 export type BlogPost = {
   slug: string;
@@ -31,6 +32,70 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "new-year-yacht-proposal-dubai",
+    title: "New Year Yacht Proposal Dubai Before Midnight",
+    description:
+      "Plan your New Year yacht proposal Dubai evening with quiet timing, a safe ring pocket and room for a private answer before the midnight crowd cheers.",
+    tag: "Guide",
+    date: "15 December 2026",
+    image: newYear2Img,
+    keywords: "New Year yacht proposal Dubai, yacht proposal Dubai, Private yacht proposal, New Year proposal timing",
+    intro:
+      "Your New Year yacht proposal Dubai plan needs room for the answer. We suggest before 11pm or after the fireworks for a quieter moment. midnight can then be your first party as an engaged couple",
+    sections: [
+      {
+        h: "New Year Yacht Proposal Dubai: When To Ask",
+        p: [
+          "Give your question space, with a safe ring pocket and time together.",
+        ],
+      },
+      {
+        h: "Choose Your Quiet Window",
+        p: [
+          "Before 11pm suits someone who prefers a private surprise. You can settle aboard without watching the clock.",
+          "After the fireworks, wait until you both feel settled. Our captain's directions still come before your signal.",
+          "Midnight suits a partner who likes noise and a crowd. But eyes turn skyward, and a stopped yacht can still move. Your partner deserve time to hear you clearly.",
+        ],
+      },
+      {
+        h: "Let The Captain Set The Pace",
+        p: [
+          "Gulf Business reported a midnight navigation pause for 31 December 2025. Routes and movement times depended on vessel size.",
+          "A similar plan was expected, but remained unconfirmed on 15 December 2026. Last year's times cannot guide this year's trip. We follow the current rules, including any required stop.",
+          "Use our team's boarding time and get ready before leaving. a late arrival cannot change marine traffic.",
+          "The National reports midnight fireworks from Atlantis, The Palm towards Atlantis The Royal. That does not confirm your yacht's view",
+        ],
+      },
+      {
+        h: "Keep The Ring Journey Simple",
+        p: [
+          "Let the question have its own time.",
+          "Keep the boxed ring zipped away, far from the rail. Practise reaching that pocket in your evening clothes.",
+          "Choose a dry, flat spot approved by our crew. only kneel when your balance feels steady.",
+          "No safe pocket? Agree a crew handover with one named person and a return signal. One person stays in charge, no passing round friends",
+        ],
+      },
+      {
+        h: "Keep Your Helpers Quiet",
+        p: [
+          "For yacht proposal Dubai plans, tell us your guest count early. Share your timing and a safe contact number. Tell us if your partner sees your alerts also.",
+          "Request a private charter with crew; nearby water may still be busy. Agree who joins you and what stays private.",
+          "Give one helper a ready signal and a wait signal. they should know your spot, then leave you space.",
+          "Let friends join only when you are ready. You can skip the photographer if cameras feel awkward.",
+        ],
+      },
+      {
+        h: "Have A Warm Backup Plan",
+        p: [
+          "Bring warm layers, shoes with grip and clothes you can move in. Agree a shore backup; our captain decides sailing and waiting spots.",
+          "Ask about flowers, cake, a sign, photographer or private chef. these are requests until agreed in writing.",
+          "New Year's Eve gets busy, so ask early about spaces. For private evening, share your group size and wishes on WhatsApp +971544420441. Get the agreed details in writing before you pay.",
+        ],
+      },
+    ],
+    cta: "Plan Your Private Proposal",
+  },
   {
     slug: "yacht-photoshoot-dubai-december",
     title: "Yacht Photoshoot Dubai For December",
