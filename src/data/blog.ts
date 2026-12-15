@@ -17,6 +17,7 @@ import familyHolidayImg from "@/assets/yachts/gulf-craft-90-ft-yacht-rental-duba
 import anniversaryDinnerImg from "@/assets/packages/romantic-yacht-dinner-package-dubai/romantic-yacht-dinner-package-dubai-4.webp";
 import photoshootDecemberImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-5.webp";
 import newYear2Img from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-14.webp";
+import houseboat2Img from "@/assets/yachts/luxury-55-ft-houseboat-rental-dubai/luxury-55-ft-houseboat-rental-dubai-5.webp";
 
 export type BlogPost = {
   slug: string;
@@ -32,6 +33,68 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "houseboat-rental-dubai-versus-yacht",
+    title: "Houseboat Rental Dubai or a Classic Yacht?",
+    description:
+      "Compare houseboat rental Dubai with a classic yacht for a calm day. Check guest limits, bedrooms, shade and lunch plans before choosing your private boat.",
+    tag: "Guide",
+    date: "16 December 2026",
+    image: houseboat2Img,
+    keywords: "houseboat rental Dubai, yacht rental Dubai, Luxury 55 Ft Houseboat, Floating 100 Ft Yacht, Dubai Marina",
+    intro:
+      "Your houseboat rental Dubai choice starts with how guests enjoy their day. Some want lunch and a long chat together. Others want fresh views before dessert reaches the table. For yacht rental Dubai, we ask about that first. the sofa can wait its turn.",
+    sections: [
+      {
+        h: "Houseboat Rental Dubai for Your Kind of Day",
+        p: [
+          "Start with your guests, then compare the space and route.",
+        ],
+      },
+      {
+        h: "A Lounge or a Moving View",
+        p: [
+          "A houseboat feels like a lounge, with a wide, flat shape. A classic yacht brings changing views and a pointed bow. Cabins and several levels are common, but layouts differ.",
+          "Our Luxury 55 Ft Houseboat holds up to 15 guests, with no bedrooms. Bookings start from 2 hours. It suits lunch or a quiet chat together",
+          "Our Floating 100 Ft Yacht holds up to 50 guests and has 2 bedrooms. It offers space for parties and private events. Ask about bedroom access, use and any overnight plans.",
+        ],
+      },
+      {
+        h: "Calm Water Still Moves",
+        p: [
+          "Houseboats suit protected water, such as Dubai Marina. Passing boats and water movement can still rock them. even on calm water, our captain chooses where we can go.",
+          "The NCM forecast for 18 to 20 December says the Arabian Gulf will be rough to very rough. It also says strong wind and cooler air.",
+          "A cruising yacht offers more scope for sightseeing, subject to conditions. The final call on leaving the berth rests with our captain. Your trip may move to another day",
+        ],
+      },
+      {
+        h: "Check the Path to Your Seat",
+        p: [
+          "A wide boat can still have steps.",
+          "Check the boarding point, handholds and path to your seats. A wide shape alone does not mean easy access.",
+          "Think about grandparents, children and everyone sitting together. Shade depends on the layout and sun angle. choose seats where adults can watch children easily.",
+          "Leave room to pass when lunch and bags arrive. Tell us about steps and shade needs before booking also.",
+        ],
+      },
+      {
+        h: "Lunch, Meetings and What Comes With It",
+        p: [
+          "For meetings, discuss tables, screens, background noise and privacy from nearby boats. Ask separately about a private chef and meals. Food does not come with the boat.",
+          "Trips come with captain and crew, fuel, water, soft drinks and ice. Plates, a sound system, safety equipment and air conditioning are included.",
+          "You leave the helm to our captain. Follow crew guidance on where to stand while moving",
+        ],
+      },
+      {
+        h: "Put Your Day in Writing",
+        p: [
+          "Send your guest count, children's ages and walking needs. We need your lunch plans and preferred balance of sitting and sightseeing.",
+          "For private lunch, check how seats face nearby boats. Share any need for a separate rest space.",
+          "Send your booking details to our team through WhatsApp at +971544420441. Confirm the boat, timing, food requests, route and weather backup in writing.",
+        ],
+      },
+    ],
+    cta: "Plan Your Calm Day",
+  },
   {
     slug: "new-year-yacht-proposal-dubai",
     title: "New Year Yacht Proposal Dubai Before Midnight",
