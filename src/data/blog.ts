@@ -18,6 +18,7 @@ import anniversaryDinnerImg from "@/assets/packages/romantic-yacht-dinner-packag
 import photoshootDecemberImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-5.webp";
 import newYear2Img from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-14.webp";
 import houseboat2Img from "@/assets/yachts/luxury-55-ft-houseboat-rental-dubai/luxury-55-ft-houseboat-rental-dubai-5.webp";
+import smallWeddingImg from "@/assets/parties/yacht-wedding-dubai/yacht-wedding-dubai-8.webp";
 
 export type BlogPost = {
   slug: string;
@@ -33,6 +34,69 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "small-yacht-wedding-dubai",
+    title: "Small Yacht Wedding in Dubai: Calm Plan for 45 Guests",
+    description:
+      "Plan your small yacht wedding in Dubai for up to 45 guests. Find simple advice on legal papers, three hours aboard, food, extras and guest comfort.",
+    tag: "Guide",
+    date: "18 December 2026",
+    image: smallWeddingImg,
+    keywords: "Small yacht wedding, yacht rental Dubai, yacht wedding, private yacht",
+    intro:
+      "Your small yacht wedding starts with the people you want beside you. We offer a 95 ft boat for up to 45 guests. It has two bedrooms and a three-hour minimum. Leave some space in your day for happy chats.",
+    sections: [
+      {
+        h: "Your Small Yacht Wedding Starts Here",
+        p: [
+          "Count your guests, settle the papers and give each moment enough time.",
+        ],
+      },
+      {
+        h: "Count Every Person First",
+        p: [
+          "Count yourselves, children and helpers before you plan the seats. Tell us about your photographer and officiant so we can check everyone boarding.",
+          "For yacht rental Dubai plans, leave room to sit and walk. Our 55 ft engagement boat holds up to 15 guests. A smaller wedding needs its own chat",
+          "WhatsApp +971544420441 with your chosen day and number of guests. Ask us to put the agreed details in writing.",
+        ],
+      },
+      {
+        h: "Keep Legal Papers On Land",
+        p: [
+          "For a small yacht wedding, sort legal papers with the right office ashore. Keep that visit clear of boarding time.",
+          "We can arrange an officiant through our team for words spoken aboard. Choose short vows or a reading, and give each speaker a turn.",
+          "Each guest needs an original ID or passport, and pets cannot join. Send one clear reminder with arrival details. Keep papers out of bouquet.",
+        ],
+      },
+      {
+        h: "Give Three Hours Some Breathing Room",
+        p: [
+          "Leave time for a quiet smile.",
+          "Your small yacht wedding needs at least three hours aboard. Parties usually last two to six hours, with three to four working best.",
+          "Allow roughly 20 minutes for boarding, then vows in the opening hour. use the middle hour for food and short speeches.",
+          "Save the last hour for cake if ordered, chats and the return. Leave ten quiet minutes between plans",
+        ],
+      },
+      {
+        h: "Which Small Yacht Wedding Extras Do You Want?",
+        p: [
+          "Flowers, decor, walkway rose petals, cake, a photographer and a DJ cost extra. Request them ahead, keeping paths clear and guests able to see.",
+          "Captain, crew, fuel, water, soft drinks, ice, plates and cups are included. you may pack food and non-alcoholic drinks for the trip.",
+          "A private chef is not included; ask us about your idea. Plan easy servings also. Near the marina, keep music lower after midnight.",
+        ],
+      },
+      {
+        h: "Plan For Wind, Shoes And Older Guests",
+        p: [
+          "A small yacht wedding needs a plan for wind too. Pin your veil, weight table cards and bring a shawl for after sunset.",
+          "Discuss another ceremony spot and timing with us beforehand. the captain's safety choices come first, and weather or sea conditions cannot be promised.",
+          "Wear flats or remove shoes on deck; save heels for ashore. One bedroom can serve as your dressing room.",
+          "Seat grandparents near the saloon without repeated moves. share mobility needs early so we can discuss boarding, steps and transfers",
+        ],
+      },
+    ],
+    cta: "Plan Your Wedding With Us",
+  },
   {
     slug: "houseboat-rental-dubai-versus-yacht",
     title: "Houseboat Rental Dubai or a Classic Yacht?",
