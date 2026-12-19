@@ -19,6 +19,7 @@ import photoshootDecemberImg from "@/assets/yachts/floating-100-ft-yacht-rental-
 import newYear2Img from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-14.webp";
 import houseboat2Img from "@/assets/yachts/luxury-55-ft-houseboat-rental-dubai/luxury-55-ft-houseboat-rental-dubai-5.webp";
 import smallWeddingImg from "@/assets/parties/yacht-wedding-dubai/yacht-wedding-dubai-8.webp";
+import jetSkiImg from "@/assets/packages/yacht-rental-with-jet-ski-package-dubai/yacht-rental-with-jet-ski-package-dubai-7.webp";
 
 export type BlogPost = {
   slug: string;
@@ -34,6 +35,71 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "yacht-with-jet-ski-dubai",
+    title: "Yacht With Jet Ski in Dubai: Easy 4 Hour Plan",
+    description:
+      "Book a yacht with jet ski in Dubai with time for riding, resting and lunch. Plan fair turns, help new riders feel ready and keep your whole group happy.",
+    tag: "Guide",
+    date: "19 December 2026",
+    image: jetSkiImg,
+    keywords: "Yacht with jet ski, yacht rental Dubai, private yacht, jet ski ride",
+    intro:
+      "Your yacht with jet ski can please both riders and sun bed fans. Our 48 ft package holds up to 12 guests and has two bedrooms. Plan riding early, then eat together. Your yacht rental Dubai plan should leave room for both groups.",
+    sections: [
+      {
+        h: "How Does Your Yacht With Jet Ski Day Work?",
+        p: [
+          "Give riders fair turns and leave everyone time to sit together.",
+        ],
+      },
+      {
+        h: "Where The Four Hours Go",
+        p: [
+          "Your yacht with jet ski lasts four hours, including one riding hour. Use the first 45 minutes to leave the marina and settle.",
+          "Next comes riding while the boat waits. our captain may change this order to suit conditions",
+          "The last two hours and 15 minutes cover lunch and the slow return. Enjoy the skyline, with swimming only if our captain allows it.",
+        ],
+      },
+      {
+        h: "Share Your Yacht With Jet Ski Time Fairly",
+        p: [
+          "List keen riders and those still deciding before you arrive. Nobody needs to ride just because friends do.",
+          "Four riders sharing 60 minutes means about 15 minutes each. Six means about 10, before allowing for briefings and handovers.",
+          "The crew sets the order and handles spare time. Give everyone a first turn before asking for another. Keep sunglasses ready also.",
+        ],
+      },
+      {
+        h: "Start Slowly And Listen",
+        p: [
+          "Your first turn can be gentle.",
+          "A certified instructor rides with you and sets eligibility, speed and area. Tell them you're new, then follow their grip advice. Life jackets are supplied for all passengers.",
+          "The instructor may stop riding because of wind or sea conditions. Tell us before booking if you cannot swim. a life jacket alone does not mean you can ride.",
+          "Wear swimwear or a rash vest; water shoes work too. Leave phones and loose hats aboard, and strap your sunglasses. Keep fresh water for salty eyes, a towel and dry top ready",
+          "December wind feels cooler when you're wet. Pregnant guests and those with back or neck pain should stay aboard. Ask your doctor about taking part.",
+        ],
+      },
+      {
+        h: "Let The Deck Guests Settle",
+        p: [
+          "Let non-riders choose seats while others get ready. Your package covers fuel, the captain and crew. We supply ice, plus water and soft drinks.",
+          "Nobody needs another task during their rest time. bring favourite drinks if you wish.",
+          "Meet for lunch once riders are dry. Leave time for chat also.",
+        ],
+      },
+      {
+        h: "Send Us Your Plans Before Boarding",
+        p: [
+          "For your yacht with jet ski, WhatsApp +971544420441. Send your date, morning or early afternoon start, guest count and riders' names.",
+          "Mention beginners, children hoping to ride and guests staying aboard. The instructor decides who can join the riding.",
+          "Bring food and non-alcoholic drinks, or request the optional mixed grill buffet. Tell us dietary needs before the day",
+          "Every guest needs original ID or passport at marina check-in. Pets cannot come aboard. share arrival details with late joiners too.",
+          "We can add riding to other packages and confirm plans in writing.",
+        ],
+      },
+    ],
+    cta: "Plan Your Day With Us",
+  },
   {
     slug: "small-yacht-wedding-dubai",
     title: "Small Yacht Wedding in Dubai: Calm Plan for 45 Guests",
