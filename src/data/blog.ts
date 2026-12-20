@@ -20,6 +20,7 @@ import newYear2Img from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italia
 import houseboat2Img from "@/assets/yachts/luxury-55-ft-houseboat-rental-dubai/luxury-55-ft-houseboat-rental-dubai-5.webp";
 import smallWeddingImg from "@/assets/parties/yacht-wedding-dubai/yacht-wedding-dubai-8.webp";
 import jetSkiImg from "@/assets/packages/yacht-rental-with-jet-ski-package-dubai/yacht-rental-with-jet-ski-package-dubai-7.webp";
+import houseboat3Img from "@/assets/yachts/luxury-55-ft-houseboat-rental-dubai/luxury-55-ft-houseboat-rental-dubai-3.webp";
 
 export type BlogPost = {
   slug: string;
@@ -35,6 +36,70 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "dubai-marina-cruise",
+    title: "Dubai Marina Cruise: 5 Simple Tips for a Calm Winter Trip",
+    description:
+      "Plan your Dubai Marina cruise with simple winter tips for JBR, Bluewaters, sunset hours, yacht sizes and boarding details before your group steps aboard.",
+    tag: "Guide",
+    date: "20 December 2026",
+    image: houseboat3Img,
+    keywords: "Dubai Marina cruise, yacht rental Dubai, private yacht, yacht cruise, Marina channel",
+    intro:
+      "A Dubai Marina cruise starts best when you leave time to settle in. Your group has the boat, and our crew and captain join you. Pick your light, find your seat, and let the towers catch your eye first.",
+    sections: [
+      {
+        h: "Plan Your Dubai Marina Cruise With Ease",
+        p: [
+          "Five small choices help you plan your winter time on board.",
+        ],
+      },
+      {
+        h: "Start Slowly And Look Up",
+        p: [
+          "Begin your Dubai Marina cruise slowly between the towers. After our crew's safety talk, choose an outside seat.",
+          "Keep bags inside cabin so everyone has room to sit. the buildings look different from down here",
+          "Every trip includes an air-conditioned interior for breaks from the breeze. Bluetooth lets you play your own music.",
+        ],
+      },
+      {
+        h: "Step Outside For JBR And Bluewaters",
+        p: [
+          "Your Dubai Marina cruise opens onto wider views near JBR. Look along the beach and promenade as you pass.",
+          "Ain Dubai, the big wheel, stands on Bluewaters Island across from JBR. Follow crew guidance when moving on deck",
+          "Put loose hats and napkins away as wind and waves increase. Hold the rail during turns; our captain adjusts the route for conditions.",
+        ],
+      },
+      {
+        h: "Which Dubai Marina Cruise Hour Fits?",
+        p: [
+          "Leave room for daylight.",
+          "Around 4 PM suits a two-hour trip into golden light. Late-December sunset falls near 5:35 PM, with Marina lights towards your return.",
+          "Start earlier for clear coastal views, or choose evening for lights and chats. bring a light jacket also.",
+          "For swimming, choose late morning or midday, before 6 PM. Weather, route and captain's approval apply; parents must watch children",
+        ],
+      },
+      {
+        h: "Choose Space For Your Whole Group",
+        p: [
+          "For yacht rental Dubai, count adults and children before choosing seats. Allow room for everyone to eat together.",
+          "The 40 ft mini yacht holds 10 guests; Majesty 48 ft holds 12. Majesty 66 ft holds 22.",
+          "Ranges vary by boat: 40 to 55 ft holds 2 to 18. Boats of 66 to 80 ft hold 20 to 35. At 88 to 105 ft, capacity runs from 40 to 90.",
+          "Most boats need two hours; the mini can take one. Larger boats need three to four hours; 95 ft Sunseeker needs four.",
+        ],
+      },
+      {
+        h: "Send Your Details Before The Day",
+        p: [
+          "Book your Dubai Marina cruise through WhatsApp at +971544420441. Send day, start time, duration, guest count, children's ages and mobility needs.",
+          "Bring food and soft drinks, or request catering ahead. Water, soft drinks, ice and tableware are included; tell us about allergies.",
+          "Most trips depart Dubai Marina; some larger boats leave elsewhere. we send exact meeting point after booking, with your agreed plan",
+          "Each guest must pack their original passport or bring their original Emirates ID. Arrive 15 to 20 minutes early; lateness never extends booked time.",
+        ],
+      },
+    ],
+    cta: "Plan Your Winter Trip",
+  },
   {
     slug: "yacht-with-jet-ski-dubai",
     title: "Yacht With Jet Ski in Dubai: Easy 4 Hour Plan",
