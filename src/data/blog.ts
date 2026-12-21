@@ -21,6 +21,7 @@ import houseboat2Img from "@/assets/yachts/luxury-55-ft-houseboat-rental-dubai/l
 import smallWeddingImg from "@/assets/parties/yacht-wedding-dubai/yacht-wedding-dubai-8.webp";
 import jetSkiImg from "@/assets/packages/yacht-rental-with-jet-ski-package-dubai/yacht-rental-with-jet-ski-package-dubai-7.webp";
 import houseboat3Img from "@/assets/yachts/luxury-55-ft-houseboat-rental-dubai/luxury-55-ft-houseboat-rental-dubai-3.webp";
+import teamBuildingImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-2.webp";
 
 export type BlogPost = {
   slug: string;
@@ -36,6 +37,68 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "team-building-dubai",
+    title: "Team Building Dubai: 5 Easy Steps for a Happy Yacht Day",
+    description:
+      "Plan team building Dubai with easy games, spare seats and time for food. Give colleagues a relaxed January yacht day, then close with a sunset pause.",
+    tag: "Guide",
+    date: "21 December 2026",
+    image: teamBuildingImg,
+    keywords: "team building Dubai, yacht rental Dubai, team outing, private yacht, small groups",
+    intro:
+      "Your team building Dubai plan needs room for people to just talk. Think four hours in January, with 10 to 40 colleagues aboard. Only your group, our captain and crew join the trip. Work can wait a little.",
+    sections: [
+      {
+        h: "Make Team Building Dubai Feel Easy",
+        p: [
+          "Choose one goal, leave spare seats and give everyone time to talk.",
+        ],
+      },
+      {
+        h: "What Is Your Team Building Dubai Goal?",
+        p: [
+          "Choose one aim: welcome new faces, ease handovers or agree on a habit. Pair new staff with someone from another department.",
+          "Ask what would help the next handover, keeping examples general. Or pick one habit to try next week. Job titles can rest also",
+        ],
+      },
+      {
+        h: "Pick Your Hours And Leave Spare Seats",
+        p: [
+          "For yacht rental Dubai, try a weekday within work hours. Plan team building Dubai for 2 PM to 6 PM in early January.",
+          "Shift half an hour later in January's second half. Sunset moves from about 5:40 PM to about 6 PM across January.",
+          "For ten colleagues, Azimut 50 ft and houseboat 55 ft each hold 15. Majesty 55 ft holds 18; Majesty 70 ft holds 28 for twenty colleagues.",
+          "For thirty, Azimut 80 ft holds 35. For forty, Majesty 88 ft and Italian 95 ft each hold 45. Floating 100 ft holds 50.",
+        ],
+      },
+      {
+        h: "Mix People Across Two Decks",
+        p: [
+          "Give every voice some space.",
+          "Mix departments in groups of four or five. Choose a reader to watch time. Ask about flybridge seating, with half upstairs and half below",
+          "Without a flybridge, use the back deck and saloon. Swap only when our crew says it is safe. quiet listeners can choose when to speak.",
+        ],
+      },
+      {
+        h: "Keep Games Short And Food Next",
+        p: [
+          "Let team building Dubai start gently: depart at 2 PM, chat at 2:30 PM. At 3:15 PM, swap spaces and play.",
+          "Try two truths and one wish, or ten company quiz questions. Stay seated or stand still; no running or balls. Hold rail during turns.",
+          "At 4:15 PM, stop for food and free chat. Bring food or book catering; collect allergies and food needs first. Choose bites needing one hand.",
+        ],
+      },
+      {
+        h: "Close At Sunset And Send Five Lines",
+        p: [
+          "Close team building Dubai at 5:15 PM, then enjoy sunset before returning at 6 PM. Lower music, bring jackets and invite one sentence each. passing is fine",
+          "Send five lines: people; January date and start; four hours; food needs; goal, spaces and equipment. WhatsApp us at +971544420441; agree details in writing before confirming.",
+          "Bluetooth sound is included; ask about microphones, screens, trainers and game equipment. Book ahead, especially weekends. Our captain can change routes or stop games for safety.",
+          "Arrive 15 to 20 minutes early with your Emirates ID or passport, in original form. Share our meeting point; late guests lose booked time. This is a dry trip, with no swimsuit needed.",
+        ],
+      },
+    ],
+    cta: "Plan Your Team Day",
+  },
   {
     slug: "dubai-marina-cruise",
     title: "Dubai Marina Cruise: 5 Simple Tips for a Calm Winter Trip",
