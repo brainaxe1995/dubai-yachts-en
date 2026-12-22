@@ -22,6 +22,7 @@ import smallWeddingImg from "@/assets/parties/yacht-wedding-dubai/yacht-wedding-
 import jetSkiImg from "@/assets/packages/yacht-rental-with-jet-ski-package-dubai/yacht-rental-with-jet-ski-package-dubai-7.webp";
 import houseboat3Img from "@/assets/yachts/luxury-55-ft-houseboat-rental-dubai/luxury-55-ft-houseboat-rental-dubai-3.webp";
 import teamBuildingImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-2.webp";
+import floatingImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-10.webp";
 
 export type BlogPost = {
   slug: string;
@@ -37,6 +38,68 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "private-yacht-dubai",
+    title: "Private Yacht Dubai: 5 Simple Steps to a Great Day Your Way",
+    description:
+      "Your private yacht Dubai trip keeps the boat for your group. Compare trips, choose space and meals, then send six details to plan your day with our team.",
+    tag: "Guide",
+    date: "22 December 2026",
+    image: floatingImg,
+    keywords: "Private yacht Dubai, yacht rental Dubai, shared cruise, private charter, yacht size",
+    intro:
+      "A private yacht Dubai trip keeps the boat for your invited guests. Our crew comes too, but other paying groups stay ashore. You book the whole space for your chosen hours. Empty seats can stay empty, even for two.",
+    sections: [
+      {
+        h: "What Does Private Yacht Dubai Hire Give You?",
+        p: [
+          "Start with your people, then choose the space and plans that suit them.",
+        ],
+      },
+      {
+        h: "Who Joins Your Private Yacht Dubai Trip?",
+        p: [
+          "Our licensed captain and trained crew look after your group. Before leaving, they explain safety rules for everyone aboard.",
+          "The captain may change your route or stop activities for safety. Your group gets the guest areas and an air-conditioned indoor space. Very welcome is that cooler seat after time outside",
+        ],
+      },
+      {
+        h: "Choose The Whole Boat Or A Seat",
+        p: [
+          "A shared cruise puts you beside other passengers on a set outing. A private charter gives your group the boat and more choice.",
+          "You choose hours and start time within availability and operating limits. our fishing trips offer both formats, so check before booking.",
+        ],
+      },
+      {
+        h: "Set Your Hours, Route And Menu",
+        p: [
+          "Your songs get their turn at sea.",
+          "Agree your hours and route with our captain on WhatsApp. Options include Dubai Marina, JBR, Palm Jumeirah and Bluewaters Island's big wheel, Ain Dubai.",
+          "Every boat has Bluetooth, so bring your playlist. Pack food and soft drinks, or ask for catering ahead. Water, soft drinks and ice come included",
+          "Pick one person to speak for everyone. lower music when our crew speaks, and name your favourite sight first.",
+        ],
+      },
+      {
+        h: "Match Yacht Size To Your Guest Count",
+        p: [
+          "For four guests, the 40 ft mini takes up to 10. Majesty 48 ft holds up to 12 guests.",
+          "Around 10 guests, consider Azimut 50 ft, which holds 15. Majesty 55 ft holds 18; houseboat 55 ft is another option.",
+          "For 20, Majesty 66 ft holds 22; Majesty 70 ft takes 28. Ferretti 78 ft and Sunseeker 95 ft each hold 20.",
+          "Azimut 80 ft takes 35; Gulf Craft 90 ft holds 41. Majesty 88 ft and Italian 95 ft each take 45.",
+          "Floating 100 ft holds 50; Corporate 105 ft takes 90. Tell us occasion too, since spare space matters.",
+        ],
+      },
+      {
+        h: "Send Six Details To Book",
+        p: [
+          "For yacht rental Dubai plans, message Toot Fun Yachts at +971544420441. Our WhatsApp team replies around the clock.",
+          "Send six details: headcount, date and start time, hours, sights, food and music, guest needs. Count children too, and clearly mention allergies, seasickness or older guests. get the agreed details in writing",
+          "Most trips depart Dubai Marina; confirmed bookings receive the exact meeting point. Each guest needs original Emirates ID or an original passport. Arrive 15 to 20 minutes early; late arrivals cannot extend booked time.",
+        ],
+      },
+    ],
+    cta: "Plan Your Private Trip",
+  },
   {
     slug: "team-building-dubai",
     title: "Team Building Dubai: 5 Easy Steps for a Happy Yacht Day",
