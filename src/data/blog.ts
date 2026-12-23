@@ -23,6 +23,7 @@ import jetSkiImg from "@/assets/packages/yacht-rental-with-jet-ski-package-dubai
 import houseboat3Img from "@/assets/yachts/luxury-55-ft-houseboat-rental-dubai/luxury-55-ft-houseboat-rental-dubai-3.webp";
 import teamBuildingImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-2.webp";
 import floatingImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-10.webp";
+import bachelorPartyImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-7.webp";
 
 export type BlogPost = {
   slug: string;
@@ -38,6 +39,70 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "bachelor-party-dubai",
+    title: "Bachelor Party Dubai: 5 Easy Steps to a Great Yacht Day",
+    description:
+      "Plan your bachelor party Dubai with friends, food and music. Compare yacht sizes, choose your hours and send six details for a private day on board.",
+    tag: "Guide",
+    date: "23 December 2026",
+    image: bachelorPartyImg,
+    keywords: "Bachelor party Dubai, yacht rental Dubai, best man, yacht party, swim stop",
+    intro:
+      "Your bachelor party Dubai starts with the groom's favourite people. Pick a day that leaves friends time after their flights. With our yacht rental Dubai options, you choose the pace. we help with the boat and agreed extras.",
+    sections: [
+      {
+        h: "How Should Your Bachelor Party Dubai Day Flow?",
+        p: [
+          "Start with his friends, then choose space, timing and the small extras.",
+        ],
+      },
+      {
+        h: "Make Bachelor Party Dubai Plans About Him",
+        p: [
+          "Keep your bachelor party Dubai plans close to his taste. Invite friends he feels at ease with.",
+          "Only your invited guests and our crew join this private trip. We can help plan surprise timing, decor and cake also",
+          "Keep jokes kind and let friends rest after travel. One organiser keeps the group chat clear.",
+        ],
+      },
+      {
+        h: "Count Everyone And Leave Some Space",
+        p: [
+          "Count yourself and the groom before choosing your boat. spare seats leave room for meals and moving around.",
+          "The 40 ft mini yacht holds 10; Majesty 48 ft holds 12. Azimut 50 ft takes 15, while Majesty 55 ft takes 18.",
+          "Majesty 66 ft holds 22; Majesty 70 ft holds 28. For twenty friends, think about that extra space.",
+          "Azimut 80 ft with jacuzzi holds 35 guests. Sunseeker 95 ft holds 20, so length alone cannot decide.",
+        ],
+      },
+      {
+        h: "Give Food And Music Their Time",
+        p: [
+          "Let him finish his lunch first.",
+          "A bachelor party Dubai trip runs two to six hours. Three to four hours works well; each yacht has its own minimum.",
+          "Bring meals and soft drinks free, or book catering ahead. Vegetarian choices are available; package food is 100% halal from certified Dubai restaurants.",
+          "Every boat has Bluetooth sound; request a DJ as an extra. let groom choose songs before boarding",
+          "For sunset, consider roughly three hours from 2:30 PM. Adjust to finish after sunset, around 5:35 PM in late December.",
+        ],
+      },
+      {
+        h: "Keep Games Simple And Follow The Crew",
+        p: [
+          "Hear the safety briefing before departure, then try a seated groom quiz. Lower music when crew speak; leave furniture and gear alone.",
+          "Swimming needs suitable weather, sea, route and captain approval for every guest. It must happen before 6 PM.",
+          "Request jet ski, banana boat or donut rides as extras. The captain may change course or stop unsafe fun.",
+        ],
+      },
+      {
+        h: "Send Six Details And Settle The Booking",
+        p: [
+          "Book your bachelor party Dubai through WhatsApp or call +971544420441. Send guest count, date and start time, hours, food and music, extras, and crew notes.",
+          "Include allergies, non-swimmers, seasickness and any surprise in crew notes. We check space, agree details, then send written meeting and boarding details.",
+          "Send names early and arrive 15 to 20 minutes before departure. Remind every friend to carry his real Emirates ID or passport, a photo of it on the phone is not enough at boarding. Late arrivals get no extra time",
+        ],
+      },
+    ],
+    cta: "Plan His Yacht Day",
+  },
   {
     slug: "private-yacht-dubai",
     title: "Private Yacht Dubai: 5 Simple Steps to a Great Day Your Way",
