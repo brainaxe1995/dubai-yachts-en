@@ -24,6 +24,7 @@ import houseboat3Img from "@/assets/yachts/luxury-55-ft-houseboat-rental-dubai/l
 import teamBuildingImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-2.webp";
 import floatingImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-10.webp";
 import bachelorPartyImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-7.webp";
+import newYear3Img from "@/assets/yachts/sunseeker-95-ft-super-yacht-rental-dubai/sunseeker-95-ft-super-yacht-rental-dubai-3.webp";
 
 export type BlogPost = {
   slug: string;
@@ -39,6 +40,69 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "new-year-day-yacht-dubai",
+    title: "New Year Day Yacht Dubai: 5 Easy Ideas for a Calm Holiday",
+    description:
+      "Plan your New Year Day yacht trip in Dubai with easy start times, simple food and space for your group. Let us help you enjoy a calm start to the year.",
+    tag: "Guide",
+    date: "24 December 2026",
+    image: newYear3Img,
+    keywords: "New Year Day yacht, yacht rental Dubai, public holiday, long weekend, private yacht",
+    intro:
+      "A New Year Day yacht gives you space for a gentle start. Bring your favourite people and leave room for lunch and a chat. We can help with yacht rental Dubai plans while you enjoy a slower morning.",
+    sections: [
+      {
+        h: "Plan Your New Year Day Yacht With Ease",
+        p: [
+          "Choose your hours, leave spare seats and keep the day simple.",
+        ],
+      },
+      {
+        h: "Let Friday Start Slowly",
+        p: [
+          "Friday 1 January 2027 is a paid UAE holiday for both work sectors. Your New Year Day yacht can wait until everyone feels awake.",
+          "If weekends are your days off, rest through Sunday 3 January. work starts again on Monday 4 January",
+          "Families can share lunch, while couples enjoy quiet with captain and crew aboard. The air-conditioned room offers shade; parents must still watch children. Friends can connect their playlist through Bluetooth also.",
+        ],
+      },
+      {
+        h: "Pick Hours That Feel Easy",
+        p: [
+          "Start your New Year Day yacht at 11 AM or noon for lunch. Or eat at home and join us for a lazy afternoon.",
+          "A 2:30 PM start ends at 5:30 PM after three hours. sunset is closer to 5:40 PM, so ask us for extra time.",
+          "Allow three or four hours for lunch and a pause. Most boats need two hours; larger ones may need three or four. Our breakfast package suggests 7 to 11 AM, perhaps for another morning",
+        ],
+      },
+      {
+        h: "Give Your New Year Day Yacht Some Room",
+        p: [
+          "Spare seats feel good after lunch.",
+          "For 6 to 8 guests, try the 40 ft mini yacht, capacity 10. Majesty 48 ft holds 12, with room to spread out.",
+          "For 10 to 14, Azimut 50 ft holds 15; Majesty 55 ft holds 18. Around 20 guests, Majesty 70 ft holds 28; Majesty 66 ft holds 22.",
+          "Bring food and soft drinks at no extra charge, or book catering ahead. water, soft drinks, ice and tableware are included. Package food is halal, with vegetarian options available.",
+        ],
+      },
+      {
+        h: "Make Room For A Swim And A Wish",
+        p: [
+          "Plan swimming before 6 PM, only with the captain's permission. Weather, sea and route affect each stop. Jet ski, banana boat and donut rides cost extra.",
+          "Share one wish for 2027, or save cards for New Year Day 2028. keep cards and decorations aboard",
+          "Order custom cake three days ahead if you want one. Pack sunscreen, a jacket and comfortable clothes.",
+        ],
+      },
+      {
+        h: "Send One Clear Message Ahead",
+        p: [
+          "Book your New Year Day yacht ahead for better choice. ask us what remains free if booking on the day.",
+          "WhatsApp +971544420441 with your date, guest count including children, hours and food choice. Add extras, allergies, young children, seasickness and anyone unable to swim.",
+          "We send meeting point, boarding time and your plan in writing. Arrive 15 to 20 minutes early; late arrivals get no extra time.",
+          "Remind every guest to carry the real ID card or passport, a photo on the phone is not accepted at the marina. Crew explain safety before departure.",
+        ],
+      },
+    ],
+    cta: "Plan Your January Escape",
+  },
   {
     slug: "bachelor-party-dubai",
     title: "Bachelor Party Dubai: 5 Easy Steps to a Great Yacht Day",
