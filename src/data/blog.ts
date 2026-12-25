@@ -25,6 +25,7 @@ import teamBuildingImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/
 import floatingImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-10.webp";
 import bachelorPartyImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-7.webp";
 import newYear3Img from "@/assets/yachts/sunseeker-95-ft-super-yacht-rental-dubai/sunseeker-95-ft-super-yacht-rental-dubai-3.webp";
+import newYear4Img from "@/assets/parties/yacht-wedding-dubai/yacht-wedding-dubai-1.webp";
 
 export type BlogPost = {
   slug: string;
@@ -40,6 +41,68 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "new-year-fireworks-photos-dubai",
+    title: "New Year Fireworks Photos Dubai: 5 Easy Tips for Great Shots",
+    description:
+      "Take better New Year fireworks photos on a Dubai yacht with easy phone tips, early group shots and safe filming. Keep some battery for your journey home.",
+    tag: "Guide",
+    date: "25 December 2026",
+    image: newYear4Img,
+    keywords: "New Year fireworks photos, yacht rental Dubai, night mode, fireworks video, private yacht",
+    intro:
+      "Your New Year fireworks photos start with a charged phone and steady hands. For Thursday 31 December 2026, we have a simple plan. Take a few good shots, then watch the sky yourself. Your screen can have a break also.",
+    sections: [
+      {
+        h: "Ready For Your New Year Fireworks Photos?",
+        p: [
+          "A little phone prep leaves more time to enjoy the sky.",
+        ],
+      },
+      {
+        h: "Plan Your New Year Fireworks Photos",
+        p: [
+          "Dubai has announced 42 displays across 33 spots, including Atlantis The Palm. Bluewaters and Burj Al Arab feature too, but yacht views aren't promised.",
+          "On a private yacht, have your camera ready before the midnight countdown. The city notice doesn't give every show's time",
+          "Last year's sea plan ran from 10 PM to 2 AM on 31 December 2025. It set rules for anchoring and drifting. We follow this year's final rules, so spots, views and viewing times aren't promised.",
+        ],
+      },
+      {
+        h: "Get Your Phone Ready Before Boarding",
+        p: [
+          "Charge your phone and power bank, and pack a short cable. Wipe the lens with a soft cloth, clear storage and test recording.",
+          "Keep cables off walkways, with your phone strapped or in a zipped pocket. For early group shot, gather around 5:35 PM if boarding before sunset.",
+          "Otherwise, use deck lights soon after boarding and stay clear of edges. our yacht packages offer a photographer as an extra.",
+        ],
+      },
+      {
+        h: "Keep Midnight Shots Simple",
+        p: [
+          "Steady hands beat busy thumbs.",
+          "Switch flash off, then try night mode only when phone and boat stay steady. Use burst for bright moments and tap the bright sky to focus.",
+          "Rest hands against a rail top or table, keeping your phone inboard. For fireworks video, take clips of 10 to 20 seconds",
+          "Hold level, filming wide first, then upright, with little movement. Our party options offer a photo and video crew as an extra. Put your phone away for one minute too.",
+        ],
+      },
+      {
+        h: "Let The Crew Guide Your Filming",
+        p: [
+          "Listen to our briefing and stay seated while the boat moves. Keep bright screens and phone torches away from the helm.",
+          "If walking, follow crew guidance, pocket your phone and keep one hand free. Never lean out, climb rails or hold phones over water.",
+          "Use the upper deck only when crew allows, and come down when asked. Keep children beside an adult who watches them directly. Our captain may stop filming or change course for safety.",
+        ],
+      },
+      {
+        h: "Share The Best And Save Your Battery",
+        p: [
+          "Choose your best ten shots, checking each for blur. Keep originals until friends save their picks, then share one group album",
+          "Ask before posting other guests' faces, and let friends add favourites. check your seat and table for phones, cables and power banks. Save battery for calls and getting home.",
+          "For yacht rental Dubai plans, send us a WhatsApp note at +971544420441. Share your group size and preferred hours. We'll put the agreed details in writing.",
+        ],
+      },
+    ],
+    cta: "Plan Your Yacht Night",
+  },
   {
     slug: "new-year-day-yacht-dubai",
     title: "New Year Day Yacht Dubai: 5 Easy Ideas for a Calm Holiday",
