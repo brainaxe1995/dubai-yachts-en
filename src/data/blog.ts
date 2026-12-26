@@ -26,6 +26,7 @@ import floatingImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floa
 import bachelorPartyImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-7.webp";
 import newYear3Img from "@/assets/yachts/sunseeker-95-ft-super-yacht-rental-dubai/sunseeker-95-ft-super-yacht-rental-dubai-3.webp";
 import newYear4Img from "@/assets/parties/yacht-wedding-dubai/yacht-wedding-dubai-1.webp";
+import shoppingFestivalImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-1.webp";
 
 export type BlogPost = {
   slug: string;
@@ -41,6 +42,69 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "dubai-shopping-festival",
+    title: "Dubai Shopping Festival: 5 Easy Steps to a Calm Sunset Trip",
+    description:
+      "Plan your Dubai Shopping Festival outing with time for shops and a private yacht sunset. Get simple boarding tips, bag advice and dates for evening shows.",
+    tag: "Guide",
+    date: "26 December 2026",
+    image: shoppingFestivalImg,
+    keywords: "Dubai Shopping Festival, yacht rental Dubai, DSF, sunset trip, shopping day",
+    intro:
+      "Give your Dubai Shopping Festival plans a quiet finish on the water. Browse the shops, have lunch, then let our captain and crew take over. The boat is private for your group. Your bags can rest elsewhere also.",
+    sections: [
+      {
+        h: "Plan Your Dubai Shopping Festival Escape",
+        p: [
+          "Set your boat hours first and leave space around the shops.",
+        ],
+      },
+      {
+        h: "Why Visit During Dubai Shopping Festival?",
+        p: [
+          "The 32nd edition runs from 4 December 2026 to 17 January 2027. More than 1,000 brands take part across over 4,000 outlets.",
+          "Visitors can plan a break around the shops. Residents can enjoy a day out close to home",
+          "School winter break ends Sunday 3 January 2027; classes return Monday 4 January. After the shops, a sunset sail gives everyone time together.",
+        ],
+      },
+      {
+        h: "Leave Time Between Shops And Sailing",
+        p: [
+          "Keep morning and early afternoon for shopping, then lunch. leave the mall early enough to drop your bags.",
+          "Try two hours from about 4 PM, with late December sunset around 5:35 PM. Most trips depart from Dubai Marina; we share your meeting point after booking.",
+          "Reach meeting point 15 to 20 minutes early. Late arrival does not extend your booked hours. Ask about our luxury chauffeur transfer add-on",
+        ],
+      },
+      {
+        h: "Pack Light For The Deck",
+        p: [
+          "Your bags can skip the boat.",
+          "Leave large bags at home, your hotel or in the car. Bring sunscreen, a light layer, your phone and a charged power bank.",
+          "Each guest needs original ID: Emirates ID for residents, passports for visitors. Phone copies cannot replace these. Zip away your receipts and valuables.",
+          "Your own food and soft drinks are welcome unless your package says otherwise. Follow crew advice on bag storage.",
+          "Check seats, cabin and deck before leaving. we are not responsible for lost or forgotten belongings.",
+        ],
+      },
+      {
+        h: "Pick One More Festival Outing",
+        p: [
+          "Dubai Shopping Festival can fill another evening too. Drone shows run at 8pm and 10pm at The Beach, JBR or Bluewaters.",
+          "IMAGINE runs daily at 7.45pm and 9pm at Festival Bay, Dubai Festival City Mall. Ruby performs at Festival Bay on New Year's Eve.",
+          "Beach Canteen runs until 27 December at Nessnass Beach, Jumeirah. Market Outside the Box runs from 8 to 24 January at The Square, Nad Al Sheba",
+        ],
+      },
+      {
+        h: "Choose Your Boat And Book Ahead",
+        p: [
+          "Book ahead during Dubai Shopping Festival, especially for weekends. For yacht rental Dubai, share your group size and ages.",
+          "Most yachts need two hours; larger yachts need three to four hours. same-day bookings depend on which boats remain free.",
+          "Send your yacht, date, start time, hours and extras. Confirm through WhatsApp or phone at +971544420441; we send written booking details. With boat booked, lunch feels calmer.",
+        ],
+      },
+    ],
+    cta: "Plan Your Private Sunset",
+  },
   {
     slug: "new-year-fireworks-photos-dubai",
     title: "New Year Fireworks Photos Dubai: 5 Easy Tips for Great Shots",
