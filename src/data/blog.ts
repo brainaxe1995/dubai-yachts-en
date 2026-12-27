@@ -27,6 +27,7 @@ import bachelorPartyImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai
 import newYear3Img from "@/assets/yachts/sunseeker-95-ft-super-yacht-rental-dubai/sunseeker-95-ft-super-yacht-rental-dubai-3.webp";
 import newYear4Img from "@/assets/parties/yacht-wedding-dubai/yacht-wedding-dubai-1.webp";
 import shoppingFestivalImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-1.webp";
+import babyShowerImg from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-14.webp";
 
 export type BlogPost = {
   slug: string;
@@ -42,6 +43,67 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "baby-shower-dubai",
+    title: "Baby Shower Dubai: 5 Easy Steps to a Calm Yacht Celebration",
+    description:
+      "Plan your baby shower Dubai party with cabin breaks, room for guests, cake and gentle games. Find easy steps for a calm private yacht day with loved ones.",
+    tag: "Guide",
+    date: "27 December 2026",
+    image: babyShowerImg,
+    keywords: "Baby shower Dubai, yacht rental Dubai, baby shower on a yacht, mum-to-be, baby shower ideas",
+    intro:
+      "A baby shower Dubai party starts with what feels right for her. We can help with cake, flowers and a quiet place to rest. Keep the trip short, leave gaps between games, and let her set the pace.",
+    sections: [
+      {
+        h: "Your Baby Shower Dubai Plan Starts Here",
+        p: [
+          "Five simple steps help you put her comfort first.",
+        ],
+      },
+      {
+        h: "Start With Her Comfort",
+        p: [
+          "Before booking your baby shower Dubai trip, she should ask her doctor. Follow that advice and tell us her health needs beforehand. Skip swimming and water sports for her.",
+          "Most yachts have a minimum of two hours. Air-conditioned cabins offer space for a quiet rest",
+          "Arrive 15 to 20 minutes early with original IDs. Residents need Emirates ID; visitors need passports, not phone images. Use flat shoes and the rail, hear the safety briefing, and report feeling unwell.",
+        ],
+      },
+      {
+        h: "Give Your Baby Shower Dubai Guests Room",
+        p: [
+          "For yacht rental Dubai, count guests first and leave space to spare. The 40 ft mini yacht has one bedroom and a one-hour minimum.",
+          "Majesty 48 ft holds up to 12 guests and has two bedrooms. It suits close family and friends below that limit. keep a bedroom free for her, with bags elsewhere.",
+          "Majesty 66 ft holds up to 22 guests and has three bedrooms. A wider circle still needs room around the table. Check the yacht card for bedroom details also",
+        ],
+      },
+      {
+        h: "Let Daylight Set The Mood",
+        p: [
+          "Let her choose the best time.",
+          "An afternoon trip brings soft winter light and mild weather. Sunset falls around 5:35 PM in late December, varying by date. book hours that include it, with sunscreen and a light layer for cooler evenings.",
+          "Plan a gentle route with the captain through Dubai Marina and nearby sights. JBR, Bluewaters and Palm Jumeirah depend on your hours and conditions.",
+        ],
+      },
+      {
+        h: "Set A Table She Will Love",
+        p: [
+          "Your baby shower Dubai table can include an optional occasion cake. Choose decorations, balloons and a bouquet of flowers too.",
+          "We offer fruit platters, Arabic sweets platters and a food buffet. Food and soft drinks from home are welcome, subject to package terms. tell us which foods she avoids",
+          "There is no fixed shower package; we combine your chosen hours and extras. We keep surprise plans private and sort decor before she arrives. You can share her favourite colours also.",
+        ],
+      },
+      {
+        h: "Keep Games Gentle And Book Early",
+        p: [
+          "Try seated birth-date guesses or written wishes, keeping her at the centre. Leave water and a light snack close by.",
+          "Our photographer is an optional extra for golden light before sunset. take group pictures early, and ask before sharing them online.",
+          "Book your baby shower Dubai trip early for weekends and peak seasons. Send your yacht, date, start time, hours, headcount and extras on WhatsApp. Or call +971544420441, then get the final plan in writing.",
+        ],
+      },
+    ],
+    cta: "Plan Her Yacht Party",
+  },
   {
     slug: "dubai-shopping-festival",
     title: "Dubai Shopping Festival: 5 Easy Steps to a Calm Sunset Trip",
