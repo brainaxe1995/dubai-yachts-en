@@ -28,6 +28,7 @@ import newYear3Img from "@/assets/yachts/sunseeker-95-ft-super-yacht-rental-duba
 import newYear4Img from "@/assets/parties/yacht-wedding-dubai/yacht-wedding-dubai-1.webp";
 import shoppingFestivalImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-1.webp";
 import babyShowerImg from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-14.webp";
+import brunchImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-6.webp";
 
 export type BlogPost = {
   slug: string;
@@ -43,6 +44,69 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "yacht-brunch-dubai",
+    title: "Yacht Brunch Dubai: 5 Easy Tips for a Beautiful Winter Day",
+    description:
+      "Plan your yacht brunch Dubai with easy winter tips on timing, boats, food and boarding. Enjoy a private morning with friends and keep your afternoon free.",
+    tag: "Guide",
+    date: "28 December 2026",
+    image: brunchImg,
+    keywords: "Yacht brunch Dubai, yacht rental Dubai, brunch on a yacht, late morning cruise, family brunch",
+    intro:
+      "Your yacht brunch Dubai starts with people you like and a gentle pace. We keep the yacht and crew just for your group. No strangers joining your table, and no early alarm needed. You choose the food, hours and little extras.",
+    sections: [
+      {
+        h: "How To Plan Your Yacht Brunch Dubai",
+        p: [
+          "Start with your guests, then give the meal enough time.",
+        ],
+      },
+      {
+        h: "Yacht Brunch Dubai In The Cool Season",
+        p: [
+          "Late morning brings soft light and a sun that feels mild. Still, wear sunscreen, as the sun stays strong on water.",
+          "Bring light jacket for the deck breeze. Think mild days and cool evenings, rather than a forecast",
+          "A late start leaves your afternoon free over the long New Year weekend. the Dubai Shopping Festival runs until 17 January, giving visiting friends more time together.",
+        ],
+      },
+      {
+        h: "Give Your Meal Time",
+        p: [
+          "For yacht rental Dubai, you pick the start and hours. Most yachts need 2 hours minimum, larger ones 3 to 4. The 40 ft mini yacht needs 1 hour.",
+          "Allow 3 hours for yacht brunch Dubai. Try boarding around 10:30 AM, leaving at 10:45 AM and eating around noon. Return around 1:45 PM, with the early afternoon still yours.",
+          "Arrive 15 to 20 minutes early at the marina we send after booking. Each guest needs their own Emirates ID card or passport, not a copy, and then the crew gives a short safety talk. your booked clock starts on time, even if you arrive late.",
+        ],
+      },
+      {
+        h: "Leave Room At The Table",
+        p: [
+          "Give everyone a comfy seat.",
+          "Count everyone for yacht brunch Dubai, including children. Majesty 48 ft takes up to 12 guests. Majesty 55 ft takes up to 18.",
+          "Cooled cabins give you a break from sun. Ask our team which outdoor seats have cover before booking",
+          "Children have life vests available, but parents must watch them throughout.",
+        ],
+      },
+      {
+        h: "Share The Food Jobs",
+        p: [
+          "Order a buffet, fruit platter or Arabic sweets platter ahead, or build your package. Our food is halal, from certified Dubai restaurants. Tell us about allergies early.",
+          "Food from home and your own juice or soft drinks cost no extra, unless your package says otherwise. Water and soft drinks are already on board; fresh juices are an add-on.",
+          "We provide plates, cups and cutlery in the hospitality kit. bring tea or coffee in a flask, and cold food in a cooler.",
+          "Write who brings what: one household handles bread, another brings a family dish. Bring cake only when you have something to celebrate",
+        ],
+      },
+      {
+        h: "Cruise Slowly And Book Early",
+        p: [
+          "Plan yacht brunch Dubai sights with our captain, within your hours and conditions. Discuss Dubai Marina, JBR, Bluewaters, Ain Dubai, Palm Jumeirah, Atlantis The Palm and Burj Al Arab.",
+          "Play your playlist through Bluetooth speakers. Swimming needs captain's approval, before 6 PM, with weather and route allowing.",
+          "Weekends fill first, so book Saturday 2 or Sunday 3 January early. WhatsApp or call +971544420441 with your time, hours, guests and food choices.",
+        ],
+      },
+    ],
+    cta: "Plan Your Brunch",
+  },
   {
     slug: "baby-shower-dubai",
     title: "Baby Shower Dubai: 5 Easy Steps to a Calm Yacht Celebration",
