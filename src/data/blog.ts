@@ -29,6 +29,7 @@ import newYear4Img from "@/assets/parties/yacht-wedding-dubai/yacht-wedding-duba
 import shoppingFestivalImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-1.webp";
 import babyShowerImg from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-14.webp";
 import brunchImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-6.webp";
+import operaNightImg from "@/assets/yachts/sunseeker-95-ft-super-yacht-rental-dubai/sunseeker-95-ft-super-yacht-rental-dubai-7.webp";
 
 export type BlogPost = {
   slug: string;
@@ -44,6 +45,69 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "dubai-opera-night",
+    title: "Dubai Opera Night: 5 Easy Steps to a Perfect Sunset Cruise",
+    description:
+      "Plan your Dubai Opera night with a sunset cruise, January shows and time ashore. Choose your yacht, pack smart shoes and leave room for the evening.",
+    tag: "Guide",
+    date: "29 December 2026",
+    image: operaNightImg,
+    keywords: "Dubai Opera night, yacht rental Dubai, sunset yacht trip, Dubai Opera show, night out in Dubai",
+    intro:
+      "Give your Dubai Opera night a calm start out on the water. Your ticket sets the pace, and we help with the boat. For private evening, leave enough room to enjoy both without rushing.",
+    sections: [
+      {
+        h: "How Should You Plan Your Dubai Opera Night?",
+        p: [
+          "Start with your show ticket, then find room for sunset.",
+        ],
+      },
+      {
+        h: "Let Your Ticket Set The Plan",
+        p: [
+          "January 2027 brings three choices: Tony Ann plays Sunday 10 January, with Arkai opening. Yuja Wang plays Friday 29 January, keeping her programme secret until that night.",
+          "The Australian Pink Floyd Show has two performances on Saturday 30 January. use the start time on your own ticket.",
+          "Book show tickets separately from the yacht. We leave Dubai Marina, never sail to Dubai Opera or Downtown. Take the boat before your show, or another day that weekend",
+        ],
+      },
+      {
+        h: "Put Sunset Inside Your Booked Hours",
+        p: [
+          "You choose your start and hours for a Dubai Opera night. Most yachts need 2 hours minimum; the 40 ft mini yacht needs 1 hour.",
+          "December ends with sunset near 5:35 PM, then January brings it a little later. choose hours that hold sunset, with a clear return time.",
+          "Arrive 15 to 20 minutes early at the marina we send after booking. Bring original IDs for everyone and hear the safety briefing. Your clock starts as booked, without extra time for late arrivals.",
+          "Leave a wide gap for shoes, traffic, parking and finding your seat.",
+        ],
+      },
+      {
+        h: "Who Is Joining Your Dubai Opera Night?",
+        p: [
+          "Count guests before choosing the boat.",
+          "The 40 ft mini yacht holds up to 10 guests, with one bedroom. The Majesty 48 ft holds up to 12, with two bedrooms.",
+          "Your group shares the boat only with our crew. cooled cabins give you a break from the sun.",
+          "Ask us about steps, seating or any details missing from the site. We can send written trip details also",
+        ],
+      },
+      {
+        h: "Dress For The Deck And Your Seat",
+        p: [
+          "For your Dubai Opera night, pick smart clothes with room to bend and sit. Try sitting in them before leaving home.",
+          "Choose soft-soled flats on deck and carry show shoes in a bag. pack a light jacket or wrap for sunset breezes.",
+          "Use sunscreen; carry original ID, a charged phone, ticket and power bank. Bring snack from home, or order fruit or Arabic sweets platters. Water and soft drinks come included.",
+        ],
+      },
+      {
+        h: "Choose Your Route And Book Ahead",
+        p: [
+          "Plan yacht rental Dubai with our captain through Dubai Marina, past JBR and Ain Dubai. Extra sights depend on hours and conditions.",
+          "Use Bluetooth speakers for piano pieces or Pink Floyd songs. let your friends chat without competing with the speakers",
+          "Add flowers or a photographer, then book by WhatsApp or phone: +971544420441. Share your show date, ticket time, guest count and yacht hours. Weekends fill first, especially Sunday 10 and Saturday 30 January.",
+        ],
+      },
+    ],
+    cta: "Plan Your Sunset Cruise",
+  },
   {
     slug: "yacht-brunch-dubai",
     title: "Yacht Brunch Dubai: 5 Easy Tips for a Beautiful Winter Day",
