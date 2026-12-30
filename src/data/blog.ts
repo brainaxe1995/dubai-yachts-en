@@ -30,6 +30,7 @@ import shoppingFestivalImg from "@/assets/yachts/floating-100-ft-yacht-rental-du
 import babyShowerImg from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-14.webp";
 import brunchImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-6.webp";
 import operaNightImg from "@/assets/yachts/sunseeker-95-ft-super-yacht-rental-dubai/sunseeker-95-ft-super-yacht-rental-dubai-7.webp";
+import landmarkImg from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-15.webp";
 
 export type BlogPost = {
   slug: string;
@@ -45,6 +46,70 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "dubai-landmarks-by-yacht",
+    title: "Dubai Landmarks by Yacht: 6 Best Sights for a Great Cruise",
+    description:
+      "See Dubai landmarks by yacht with your own group and crew. Plan six sights, sunset, the right boat size and separate land visits for your next Dubai trip.",
+    tag: "Guide",
+    date: "30 December 2026",
+    image: landmarkImg,
+    keywords: "Dubai landmarks by yacht, yacht rental Dubai, Burj Al Arab, Palm Jumeirah, Ain Dubai",
+    intro:
+      "Seeing Dubai landmarks by yacht gives your group a private deck for six sights. Our yacht rental Dubai trips include the whole boat and crew for you. Bring sunscreen and your camera, then let us help plan your hours.",
+    sections: [
+      {
+        h: "Plan Your Dubai Landmarks by Yacht Trip",
+        p: [
+          "Give each sight enough time and keep land visits for another day.",
+        ],
+      },
+      {
+        h: "Where Do Dubai Landmarks by Yacht Trips Begin?",
+        p: [
+          "We send your marina meeting point once you book. Arrive 15 to 20 minutes early with everyone's original ID. Hear the crew's safety briefing before your booked time starts.",
+          "Agree your route with the captain before leaving. Safety or official orders may change it also",
+          "See Dubai Marina's towers from the channel. then watch JBR Beach's promenade from the sea.",
+        ],
+      },
+      {
+        h: "The Wheel And The Sunset",
+        p: [
+          "Ain Dubai stands on Bluewaters Island, the world's largest observation wheel. You see it from the water, with no ride or island stop.",
+          "Sunset falls around 5:35 PM at December's end, a little later through January. Pick a start time that keeps sunset within your trip.",
+          "Keep a light jacket beside you as the breeze picks up after sunset. the wheel might light up, but we cannot promise it.",
+        ],
+      },
+      {
+        h: "The Island And Its Famous Resort",
+        p: [
+          "Leave room for a cabin break.",
+          "Palm Jumeirah is the world's largest man-made island. From deck, you see water-level views, not its palm outline. Atlantis The Palm overlooks the Gulf waters.",
+          "You choose your start time and hours. Most yachts need 2 hours minimum; larger yachts need 3 to 4 hours. Ask us how long your sights need.",
+          "The 40 ft mini yacht holds up to 10 guests. Majesty 48 ft holds up to 12; Majesty 55 ft holds up to 18.",
+          "Step into the cooled cabins for a break from the sun",
+        ],
+      },
+      {
+        h: "The Sail-Shaped Hotel From Outside",
+        p: [
+          "Burj Al Arab stands 321 metres tall on its own artificial island. You see this sail-shaped hotel only from outside.",
+          "Keep your phone on a strap and try the wide setting. use warm light before sunset and follow crew guidance for a better angle.",
+          "Our photographer add-on lets everyone join the picture. Gulf News expects the hotel to welcome guests again in October 2027.",
+        ],
+      },
+      {
+        h: "A Land Day And Your Booking",
+        p: [
+          "Save the Museum of the Future on Sheikh Zayed Road for another day. You never see it from our yacht. Gulf News expects it to reopen in the first quarter of 2027.",
+          "Plans include new displays, immersive visits and hands-on spaces; its outer shape stays unchanged. Check official hotel and museum news before setting land dates",
+          "Bring food from home unless your package says otherwise. Fruit or Arabic sweets platters are add-ons also.",
+          "Book early for weekends through WhatsApp or call +971544420441. Share your yacht, date, start time, hours, guest count and add-ons. Get your plan in writing.",
+        ],
+      },
+    ],
+    cta: "Plan Your Private Cruise",
+  },
   {
     slug: "dubai-opera-night",
     title: "Dubai Opera Night: 5 Easy Steps to a Perfect Sunset Cruise",
