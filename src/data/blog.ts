@@ -31,6 +31,7 @@ import babyShowerImg from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/ital
 import brunchImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floating-100-ft-yacht-rental-dubai-6.webp";
 import operaNightImg from "@/assets/yachts/sunseeker-95-ft-super-yacht-rental-dubai/sunseeker-95-ft-super-yacht-rental-dubai-7.webp";
 import landmarkImg from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-15.webp";
+import digitalDetoxImg from "@/assets/yachts/luxury-40-ft-mini-yacht-rental-dubai/luxury-40-ft-mini-yacht-rental-dubai-5.webp";
 
 export type BlogPost = {
   slug: string;
@@ -46,6 +47,67 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "digital-detox-dubai",
+    title: "Digital Detox Dubai: 5 Easy Steps to a Calm Fresh Start",
+    description:
+      "Plan your digital detox Dubai trip with five easy steps. Pick a private yacht, set simple phone rules and enjoy quiet time with your favourite people.",
+    tag: "Guide",
+    date: "31 December 2026",
+    image: digitalDetoxImg,
+    keywords: "digital detox Dubai, yacht rental Dubai, screen time, phone-light day, fresh start",
+    intro:
+      "A digital detox Dubai trip gives your phone a smaller role. You keep it nearby for calls that matter. We handle the boat while you spend time with your favourite people.",
+    sections: [
+      {
+        h: "Plan Your Digital Detox Dubai Escape",
+        p: [
+          "Five simple steps help you spend less time scrolling and more time together.",
+        ],
+      },
+      {
+        h: "Pick Your Day And Hours",
+        p: [
+          "Friday 1 January 2027 is the announced government and private sector holiday. With the usual weekend, many employees get three days off. Federal government staff return to their usual hours on Monday 4 January 2027.",
+          "Any early January day works. Choose your start time and stay up to a full day. Most yachts need two hours, larger ones three to four, and the 40 ft mini one hour",
+          "Our four-hour breakfast cruise uses a 48 ft yacht for up to 12 guests. Arabic breakfast is included, with 7 to 11 AM recommended. Ask for sunset within your trip instead; same-day bookings need a free yacht.",
+        ],
+      },
+      {
+        h: "Agree Your Phone Rules",
+        p: [
+          "Read the meeting point and boarding notes before leaving home. Arrive to the marina 15 to 20 minutes early with original ID. Listen to the crew's safety briefing.",
+          "Agree simple screen time rules together, keeping phones available for necessary calls. Put them on silent in one bag inside the cooled cabin. tell family when you'll be away.",
+          "Save one short moment for sunset pictures. Pick a playlist beforehand for one phone on our Bluetooth system. No music works also",
+        ],
+      },
+      {
+        h: "Which Yacht For Digital Detox Dubai?",
+        p: [
+          "Keep the boat to yourselves.",
+          "Private hire gives your group the whole yacht and crew alone. A licensed captain and trained crew handle the trip. Nobody needs to follow a map.",
+          "The 40 ft mini takes up to 10 guests, with one bedroom. Majesty 48 ft holds up to 12, with two bedrooms. Agree a slow route past Dubai Marina, JBR Beach or Palm Jumeirah.",
+        ],
+      },
+      {
+        h: "Make Space For Simple Things",
+        p: [
+          "Bring a book or cards, then settle in for a chat. Swimming is only before 6 PM, with captain approval. Conditions and the route decide if it can happen.",
+          "Home food and soft drinks are welcome unless your package says otherwise. We offer fruit or Arabic sweets platters as extras. We serve soft drinks and water at no extra cost.",
+          "Watch sunset from the deck with light jacket nearby. the cooled cabins offer a break from the sun",
+        ],
+      },
+      {
+        h: "Keep The Habit Going",
+        p: [
+          "Add a professional photographer for your agreed picture moment. Your phones can stay packed while someone else holds the camera.",
+          "Collect every phone and bag before stepping off. We aren't responsible for belongings left aboard. Plan another phone-light day of 2027 before leaving the marina.",
+          "For yacht rental Dubai bookings, WhatsApp or call +971544420441. Share your yacht, date, start time, hours, guest count and extras. Book ahead, especially for weekends; we send your written plan and boarding details after booking.",
+        ],
+      },
+    ],
+    cta: "Plan Your Quiet Escape",
+  },
   {
     slug: "dubai-landmarks-by-yacht",
     title: "Dubai Landmarks by Yacht: 6 Best Sights for a Great Cruise",
