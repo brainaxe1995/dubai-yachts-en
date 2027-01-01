@@ -32,6 +32,7 @@ import brunchImg from "@/assets/yachts/floating-100-ft-yacht-rental-dubai/floati
 import operaNightImg from "@/assets/yachts/sunseeker-95-ft-super-yacht-rental-dubai/sunseeker-95-ft-super-yacht-rental-dubai-7.webp";
 import landmarkImg from "@/assets/yachts/italian-95-ft-yacht-rental-dubai/italian-95-ft-yacht-rental-dubai-15.webp";
 import digitalDetoxImg from "@/assets/yachts/luxury-40-ft-mini-yacht-rental-dubai/luxury-40-ft-mini-yacht-rental-dubai-5.webp";
+import yogaImg from "@/assets/yachts/majesty-70-ft-yacht-rental-dubai/majesty-70-ft-yacht-rental-dubai-13.webp";
 
 export type BlogPost = {
   slug: string;
@@ -47,6 +48,67 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "yacht-yoga-dubai",
+    title: "Yacht Yoga Dubai: 5 Easy Steps to a Great Morning on Deck",
+    description:
+      "Plan yacht yoga Dubai with your own teacher and friends. Choose deck space, morning hours and simple stretches, with our captain choosing where to stop.",
+    tag: "Guide",
+    date: "1 January 2027",
+    image: yogaImg,
+    keywords: "Yacht yoga Dubai, yacht rental Dubai, yoga on a yacht, morning yoga, yoga mats",
+    intro:
+      "Your yacht yoga Dubai plan starts with friends, a teacher and enough space. Choose January or February 2027 for your private outing. You bring the stretches, we handle the boat. Nobody needs to impress the person on the next mat.",
+    sections: [
+      {
+        h: "How Do You Plan Yacht Yoga Dubai?",
+        p: [
+          "Give your group time to sail, stretch and rest before heading back.",
+        ],
+      },
+      {
+        h: "Pick Your Day And Hours",
+        p: [
+          "Start yacht yoga Dubai within the breakfast cruise window, 7 to 11 AM. Choose your date, start and hours before the marina gets busy.",
+          "Most yachts need 2 hours minimum; larger ones need 3 to 4. The 40 ft mini yacht allows 1 hour.",
+          "Ask us what fits sailing out, your session, a rest and returning. book ahead for weekends; same-day trips need a free yacht",
+        ],
+      },
+      {
+        h: "Find Space For Yacht Yoga Dubai",
+        p: [
+          "Private hire keeps the whole yacht and crew for your group alone. Guest limits do not tell you how many mats fit.",
+          "The 40 ft mini yacht takes up to 10 guests. Majesty 48 ft takes 12; Majesty 55 ft takes 18.",
+          "For yacht yoga Dubai, share mat counts and sizes for our advice. Count your teacher as guest, even when a friend leads. Air-conditioned cabins give you a break from the sun.",
+        ],
+      },
+      {
+        h: "Board And Wait For The Captain",
+        p: [
+          "Our captain gives the go-ahead.",
+          "Most trips depart from Dubai Marina; follow the meeting details sent after booking. Arrive 15 to 20 minutes early, bringing original ID for check-in. Everyone hears the crew's safety talk, including your teacher.",
+          "Agree your route together; our captain chooses the stop and may reroute for safety. Unroll mats only after the captain confirms the stop; pack before moving. stopped boats still move with water, so pause or finish when told",
+        ],
+      },
+      {
+        h: "Keep Your Stretches Slow And Low",
+        p: [
+          "Bring your own non-slip mats, small towels and teacher. We supply none of these and have no yoga package.",
+          "Leave gaps between mats and stay clear of deck edges. Use seated or lying poses, gentle stretches and slow breathing. Skip one-leg balances and upside-down poses; everyone follows their own pace.",
+          "Pack sunscreen, light clothes and a light layer also. Keep free mineral water nearby; choose a quiet Bluetooth playlist before boarding. silence works just as well if your group prefers it.",
+        ],
+      },
+      {
+        h: "Rest And Reserve Your Outing",
+        p: [
+          "After yacht yoga Dubai, swimming needs captain approval and must finish before 6 PM. Weather, sea conditions and your route decide if it fits.",
+          "Bring breakfast or add a fruit platter and professional photographer for a group photo. Gather every mat, towel and bag before leaving.",
+          "For yacht rental Dubai, WhatsApp or call +971544420441 early, especially for weekends. Share yacht, date, start, hours, guests including teacher, mat count and extras. We confirm your plan in writing.",
+        ],
+      },
+    ],
+    cta: "Plan Your Deck Morning",
+  },
   {
     slug: "digital-detox-dubai",
     title: "Digital Detox Dubai: 5 Easy Steps to a Calm Fresh Start",
